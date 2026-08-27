@@ -33,3 +33,18 @@
 - stripe/link-cli — 让AI agent代表用户自主完成支付的CLI工具
 - TauricResearch/TradingAgents — 多智能体协作的LLM金融交易框架
 - QuantumNous/new-api — 统一各类LLM接口格式的AI模型网关
+
+## 2026-08-27
+- grafana/mcp-grafana — Grafana官方MCP服务器，让AI agent能查询可观测性数据
+- ongridio/ongrid — 通过对话诊断和修复基础设施问题的AI Ops agent
+- max-sixty/worktrunk — 面向AI agent并行工作流设计的git worktree管理CLI
+- OthmanAdi/planning-with-files — 基于文件的AI agent持久化任务规划方案，防止长任务失忆
+- anthropics/claude-plugins-official — Anthropic官方Claude Code插件市场
+- can1357/oh-my-pi — IDE内置的coding agent
+- rohitg00/agentmemory — 基于真实benchmark验证的AI coding agent持久记忆方案
+- diegosouzapw/OmniRoute — 统一代理350+ LLM提供商/1200+模型的免费AI网关
+- temporalio/temporal — 分布式durable workflow编排引擎
+- open-telemetry/opentelemetry-collector-contrib — OpenTelemetry Collector社区扩展组件仓库
+- rawfilejson/awesome-osint-arsenal — OSINT与安全侦察工具一键安装合集
+- github/spec-kit — 规范驱动开发(Spec-Driven Development)工具包
+- agentgateway/agentgateway — 面向AI agent/MCP server的高性能代理网关
