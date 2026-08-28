@@ -48,3 +48,18 @@
 - rawfilejson/awesome-osint-arsenal — OSINT与安全侦察工具一键安装合集
 - github/spec-kit — 规范驱动开发(Spec-Driven Development)工具包
 - agentgateway/agentgateway — 面向AI agent/MCP server的高性能代理网关
+
+## 2026-08-28
+- github/github-mcp-server — GitHub官方MCP服务器，让AI agent直接操作Issue/PR/CI
+- opencost/opencost — Kubernetes工作负载与云成本监控工具
+- vllm-project/semantic-router — 异构LLM推理场景下的可编程混合模型路由器
+- czlonkowski/n8n-skills — 面向Claude Code的n8n工作流搭建技能包
+- mksglu/context-mode — AI编码agent的上下文窗口优化与沙箱执行工具
+- github/copilot-cli — GitHub官方推出的终端AI编码agent CLI
+- anthropics/skills — Anthropic官方Agent Skills公开仓库
+- JetBrains/go-modern-guidelines — JetBrains发布的指导AI编码agent写现代Go代码的规范
+- ai-dynamo/dynamo — NVIDIA支持的数据中心级分布式LLM推理服务框架
+- infiniflow/ragflow — 融合RAG与Agent能力的检索增强生成引擎
+- GyulyVGC/sniffnet — Rust编写的跨平台网络流量监控工具
+- obra/superpowers — agentic技能框架与软件开发方法论
+- cachix/devenv — 基于Nix的声明式开发环境管理工具
