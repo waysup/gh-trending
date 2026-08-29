@@ -63,3 +63,18 @@
 - GyulyVGC/sniffnet — Rust编写的跨平台网络流量监控工具
 - obra/superpowers — agentic技能框架与软件开发方法论
 - cachix/devenv — 基于Nix的声明式开发环境管理工具
+
+## 2026-08-29
+- workweave/router — Go编写的agent系统模型路由器，<50ms内路由请求到合适模型，降本40-70%
+- rtk-ai/rtk — Rust编写的CLI代理，压缩常见开发命令输出降低LLM token消耗60-90%
+- grafana/alloy — Grafana推出的可编程OpenTelemetry Collector发行版
+- Agenta-AI/agenta — 面向AI agent与自动化构建/评估的LLMOps工作台
+- ChromeDevTools/chrome-devtools-mcp — 官方Chrome DevTools MCP服务器，让AI agent操作浏览器调试
+- tt-a1i/archify — 生成可验证架构/时序/数据流图的Agent Skill
+- DietrichGebert/ponytail — 让AI coding agent思维方式更像资深工程师的prompt工程实验
+- livekit/agents — 用于构建实时语音AI agent的框架
+- Graphify-Labs/graphify — 把代码库、文档、SQL schema转成可查询知识图谱
+- jnMetaCode/agency-agents-zh — 含267个行业角色的中文AI agent框架
+- flyteorg/flyte — 面向数据/模型/计算编排的动态弹性工作流引擎
+- koala73/worldmonitor — AI驱动的实时全球新闻情报聚合仪表盘
+- t8y2/dbx — 支持90+数据库的轻量级跨平台数据库客户端
