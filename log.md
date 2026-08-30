@@ -78,3 +78,17 @@
 - flyteorg/flyte — 面向数据/模型/计算编排的动态弹性工作流引擎
 - koala73/worldmonitor — AI驱动的实时全球新闻情报聚合仪表盘
 - t8y2/dbx — 支持90+数据库的轻量级跨平台数据库客户端
+
+## 2026-08-30
+- semaphoreui/semaphore — Ansible/Terraform/PowerShell的现代化Web管理平台，可替代终端手动部署
+- anchore/syft — 从容器镜像/文件系统生成SBOM软件物料清单的CLI工具
+- anthropics/claude-code-action — 官方Claude Code GitHub Action，可接入CI自动做PR代码审查/修复
+- wonderwhy-er/DesktopCommanderMCP — 让Claude通过MCP直接操作本机终端与文件系统的服务器
+- Dicklesworthstone/destructive_command_guard — 拦截AI agent执行危险git/shell命令的高性能安全钩子
+- K-Dense-AI/scientific-agent-skills — 165个可复用的AI科学家agent技能库
+- tailscale/tailcat — 基于Tailscale数据面的netcat替代工具
+- juanfont/headscale — 开源自建的Tailscale控制服务器实现
+- abi/screenshot-to-code — 截图一键转可用前端代码的AI工具
+- FalkorDB/FalkorDB — 面向GraphRAG场景的高性能图数据库
+- warpdotdev/warp — Rust编写的agentic开发终端
+- dmtrKovalenko/fff — 面向AI agent与编辑器的极速文件搜索SDK
