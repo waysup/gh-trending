@@ -92,3 +92,17 @@
 - FalkorDB/FalkorDB — 面向GraphRAG场景的高性能图数据库
 - warpdotdev/warp — Rust编写的agentic开发终端
 - dmtrKovalenko/fff — 面向AI agent与编辑器的极速文件搜索SDK
+
+## 2026-08-31
+- kenn-io/agentsview — AI编码agent会话浏览、token成本追踪与分析工具
+- pranshuparmar/witr — 进程/端口/容器溯源排障CLI+TUI工具
+- komari-monitor/komari — 轻量级自托管服务器监控方案
+- 1Panel-dev/1Panel — Linux服务器管理面板升级为AI管理平台
+- THU-MAIC/OpenMAIC — 多智能体AI互动课堂生成平台
+- unslothai/unsloth — 本地大模型训练/推理效率工具
+- agent0ai/agent-zero — 给AI agent配备完整Linux桌面环境的框架
+- firecrawl/firecrawl — 网页抓取转LLM可用数据的API
+- getsentry/self-hosted — Sentry错误监控自托管版本
+- MichaelCade/90DaysOfDevOps — DevOps系统化自学资源
+- mobile-next/mobile-mcp — 移动端自动化MCP服务器
+- tashfeenahmed/freellmapi — 聚合34家免费LLM额度的统一API路由器
