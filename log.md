@@ -106,3 +106,18 @@
 - MichaelCade/90DaysOfDevOps — DevOps系统化自学资源
 - mobile-next/mobile-mcp — 移动端自动化MCP服务器
 - tashfeenahmed/freellmapi — 聚合34家免费LLM额度的统一API路由器
+
+## 2026-09-01
+- affaan-m/ECC — Claude Code等AI编程助手的工程流程与安全审计工具包
+- abhigyanpatwari/GitNexus — 客户端运行的代码知识图谱/架构分析引擎
+- unclecode/crawl4ai — 面向LLM优化的开源网页爬虫，抓取结果转Markdown
+- community-scripts/ProxmoxVE — Proxmox VE一键部署脚本合集
+- mukul975/cve-mcp-server — 聚合21个数据源的CVE漏洞情报MCP服务器
+- kunchenguid/no-mistakes — Git push前的AI代码质量门禁工具
+- TecharoHQ/anubis — 拦截AI爬虫的Web防火墙
+- Hmbown/CodeWhale — Rust编写的开源终端编码agent
+- alphaXiv/openresearch-cli — 本地优先的科研agent工作台
+- PrefectHQ/prefect — Python工作流编排框架
+- MakazhanAlpamys/Soup — YAML配置驱动的LLM微调工具
+- jingyaogong/minimind — 从零训练迷你大模型的教学项目
+- paperclipai/paperclip — AI agent团队化管理应用
