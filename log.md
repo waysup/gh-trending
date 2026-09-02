@@ -107,6 +107,20 @@
 - mobile-next/mobile-mcp — 移动端自动化MCP服务器
 - tashfeenahmed/freellmapi — 聚合34家免费LLM额度的统一API路由器
 
+## 2026-09-02
+- seakee/CPA-Manager-Plus — AI网关可观测性与成本/配额/账号健康管理面板
+- NVIDIA/SkillSpector — AI Agent技能安全扫描器
+- TencentCloud/CubeSandbox — 面向AI Agent的即时并发安全沙箱
+- Dokploy/dokploy — 自托管PaaS部署平台，替代Vercel/Heroku
+- Osmantic/ODS — 把闲置PC/Mac/Linux变成本地AI推理服务器
+- Zackriya-Solutions/meetily — 隐私优先、本地转录的AI会议助手
+- apache/iggy — Rust编写的高性能消息流引擎
+- Ed1s0nZ/CyberStrikeAI — AI原生网络安全作战系统，具备治理化执行与记忆
+- browser-use/video-use — 用coding agent编辑视频
+- farion1231/cc-switch — Claude Code等AI agent多配置切换桌面工具
+- raphabot/awesome-cybersecurity-agentic-ai — 网络安全agentic AI资源合集
+- 0xPlaygrounds/rig — Rust编写的模块化LLM应用开发框架
+
 ## 2026-09-01
 - affaan-m/ECC — Claude Code等AI编程助手的工程流程与安全审计工具包
 - abhigyanpatwari/GitNexus — 客户端运行的代码知识图谱/架构分析引擎
