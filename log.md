@@ -5,6 +5,20 @@
 - owner/repo — 一句话说明
 -->
 
+## 2026-09-03
+- VictoriaMetrics/VictoriaMetrics — 兼容Prometheus协议的高性能时序监控数据库，可作长期存储/降本方案
+- cilium/cilium — 基于eBPF的K8s网络与可观测性/安全平台，无侵入获取流量数据
+- danielmiessler/Fabric — 把常见AI任务封装成可复用Prompt Pattern的命令行框架
+- google-research/timesfm — Google开源时序预测基础模型，可用于容量预测/异常检测
+- KeygraphHQ/shannon — AI agent驱动的Web应用/API自动化渗透测试工具
+- pacifio/atlas — Rust编写的多AI coding agent变更追踪与"版本控制"工具
+- gastownhall/gastown — Go编写的多Agent工作区调度管理器
+- mlc-ai/web-llm — 基于WebGPU的浏览器内LLM推理引擎
+- arcboxlabs/arcbox — Rust编写的<100ms极速启动AI agent隔离沙箱
+- ScrapeGraphAI/Scrapegraph-ai — 基于LLM理解网页结构的智能爬虫库
+- superset-sh/superset — 编排多个并行Coding Agent的Agentic IDE
+- JuliusBrussee/caveman — 用"穴居人语"压缩交流降低Claude Code token消耗的创意技能
+
 ## 2026-08-25
 - alibaba/open-code-review — 阿里开源的LLM代码审查CLI，可接入GitHub Actions/GitLab CI做AI代码审查
 - Tracer-Cloud/opensre — AI SRE agent框架，自动采集日志/指标/追踪做根因分析与修复建议
