@@ -13,6 +13,18 @@
 - [rustfs/rustfs](https://github.com/rustfs/rustfs) — 比MinIO快2.3倍的Rust编写S3兼容对象存储
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) — 降低LLM token消耗60-90%的Rust CLI代理
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) — 把代码库/文档/SQL schema转成可查询知识图谱
+- [opentofu/opentofu](https://github.com/opentofu/opentofu) — 开源无供应商锁定的Terraform替代品，兼容现有.tf生态
+- [actions/actions-runner-controller](https://github.com/actions/actions-runner-controller) — GitHub Actions自托管Runner的K8s弹性伸缩控制器
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) — 面向对象存储、统一存储metrics/logs/traces的可观测性数据库
+- [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) — 基于SQLite+FTS5、通过MCP给AI编码agent提供跨会话持久记忆
+- [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) — 统一Claude/OpenAI/Gemini/Grok等多个LLM订阅账号的代理服务
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) — 开源AI编码agent，今日trending日榜前列
+- [github/spec-kit](https://github.com/github/spec-kit) — 规范驱动开发(Spec-Driven Development)工具包
+- [sgl-project/sglang](https://github.com/sgl-project/sglang) — 高性能LLM/多模态模型推理服务框架
+- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) — 一体化容器/代码安全扫描与SBOM生成工具
+- [crossplane/crossplane](https://github.com/crossplane/crossplane) — CNCF云原生控制平面，用K8s API统一编排云资源
+- [kedacore/keda](https://github.com/kedacore/keda) — K8s事件驱动自动伸缩组件，突破CPU/内存指标局限
+- [langgenius/dify](https://github.com/langgenius/dify) — Agentic工作流与RAG开发的一站式低代码平台
 
 <!-- 每次运行在这里追加一节，格式（务必写成 Markdown 链接，不要写没有链接的纯文本 owner/repo）：
 ## YYYY-MM-DD
