@@ -1,5 +1,19 @@
 # 推荐日志
 
+## 2026-09-04
+- anthropics/skills — Anthropic官方Agent Skills规范与样例仓库，可封装团队运维SOP为标准化技能
+- vllm-project/semantic-router — 异构LLM推理场景的语义路由器，按请求复杂度动态选模型降本
+- tbphp/gpt-load — 自托管AI网关，支持多渠道多密钥调度与自动故障转移
+- open-telemetry/opentelemetry-collector-contrib — OTel Collector社区扩展组件库，补齐可观测性覆盖面
+- eneskirca/nodeterm — 基于tmux的AI coding agent多会话终端管理工具
+- mattpocock/skills — 今日trending榜首，TS布道者公开的真实.agents技能目录
+- DietrichGebert/ponytail — 让AI coding agent思维更像资深工程师的prompt工程实验，今日涨星最快
+- stablyai/orca — 支持多agent并行协作的智能开发环境(ADE)
+- cloudwego/eino — 字节跳动开源的Go语言LLM应用开发框架
+- rustfs/rustfs — 比MinIO快2.3倍的Rust编写S3兼容对象存储
+- rtk-ai/rtk — 降低LLM token消耗60-90%的Rust CLI代理
+- Graphify-Labs/graphify — 把代码库/文档/SQL schema转成可查询知识图谱
+
 <!-- 每次运行在这里追加一节，格式：
 ## YYYY-MM-DD
 - owner/repo — 一句话说明
