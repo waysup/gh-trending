@@ -1,5 +1,19 @@
 # 推荐日志
 
+## 2026-09-05
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) — Claude Code/Codex等AI coding agent多配置一键切换桌面工具
+- [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) — AI Agent技能安全扫描器，可接入CI做Skill/插件安全审计
+- [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) — AWS官方AI-DLC自适应工作流规则，约束AI编码agent遵循研发流程
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 官方Chrome DevTools MCP服务器，让AI agent操作浏览器调试
+- [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) — 面向AI Agent的即时并发安全沙箱，适合AIOps自愈脚本隔离执行
+- [blader/humanizer](https://github.com/blader/humanizer) — 去除AI生成文本痕迹的Agent Skill
+- [jj-vcs/jj](https://github.com/jj-vcs/jj) — 兼容Git、更简单强大的新一代版本控制系统
+- [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) — 跨AI编码agent厂商的长期记忆与交接方案
+- [multica-ai/multica](https://github.com/multica-ai/multica) — 让人类与AI Agent协同工作的开源自托管平台
+- [project-zot/zot](https://github.com/project-zot/zot) — 生产级云原生OCI镜像/制品仓库
+- [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) — Google Antigravity AI IDE账号切换管理工具
+- [jingyaogong/minimind](https://github.com/jingyaogong/minimind) — 从零训练迷你大模型的教学项目
+
 ## 2026-09-04
 - [anthropics/skills](https://github.com/anthropics/skills) — Anthropic官方Agent Skills规范与样例仓库，可封装团队运维SOP为标准化技能
 - [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) — 异构LLM推理场景的语义路由器，按请求复杂度动态选模型降本
