@@ -1,5 +1,19 @@
 # 推荐日志
 
+## 2026-09-06
+- [github/github-mcp-server](https://github.com/github/github-mcp-server) — GitHub官方MCP服务器，让AI agent直接操作Issue/PR/CI/Actions
+- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) — 基于K8s CRD的云原生Agentic AI平台，可用于AIOps故障诊断与自愈
+- [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) — 支持后台任务/AI agent/持久化工作流的高吞吐编排引擎
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — Rust编写的原生浏览器自动化CLI，专为AI agent设计
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 支持17个平台的AI编码agent上下文窗口优化与会话记忆工具
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) — 跨平台通用AI操作agent，今日trending日榜前列
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — NousResearch推出的可持续成长型AI agent
+- [earendil-works/pi](https://github.com/earendil-works/pi) — 统一LLM API/agent loop/TUI/编码CLI的AI agent工具包
+- [ollama/ollama](https://github.com/ollama/ollama) — 本地运行大模型的工具，近期新增Kimi-K2.6/GLM-5.2等模型支持
+- [openfga/openfga](https://github.com/openfga/openfga) — 仿Google Zanzibar的高性能细粒度授权引擎
+- [netbirdio/netbird](https://github.com/netbirdio/netbird) — 基于WireGuard的安全组网方案，支持SSO/MFA细粒度访问控制
+- [nolabs-ai/nono](https://github.com/nolabs-ai/nono) — 面向AI agent的零信任安全多路复用执行环境
+
 ## 2026-09-05
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) — Claude Code/Codex等AI coding agent多配置一键切换桌面工具
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) — AI Agent技能安全扫描器，可接入CI做Skill/插件安全审计
