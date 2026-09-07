@@ -54,6 +54,20 @@
 - [kedacore/keda](https://github.com/kedacore/keda) — K8s事件驱动自动伸缩组件，突破CPU/内存指标局限
 - [langgenius/dify](https://github.com/langgenius/dify) — Agentic工作流与RAG开发的一站式低代码平台
 
+## 2026-09-07
+- [netdata/netdata](https://github.com/netdata/netdata) — AI驱动的全栈实时可观测性平台，边缘异常检测且低资源占用
+- [Soju06/codex-lb](https://github.com/Soju06/codex-lb) — 多账号ChatGPT/Codex负载均衡与用量成本Dashboard
+- [nklmilojevic/sofka](https://github.com/nklmilojevic/sofka) — Rust编写的下一代K8s TUI，通用渲染管道+内置GitOps支持
+- [Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) — 为AI编码agent配置持久记忆与规格驱动开发工作流的工具
+- [experientiallabs/experiential](https://github.com/experientiallabs/experiential) — 零加价开源AI模型网关，统一托管/自托管/本地模型调用
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 资深工程师实战AI编码agent技能库，持续霸榜trending
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 面向Claude Code的38种零依赖HTML/SVG图表生成技能
+- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) — 多智能体协作元框架，支持层级/网格/自适应拓扑编排
+- [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex) — 面向AI agent的增量数据处理引擎，只重算变化部分降本90%+
+- [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools) — 通用AI IDE账号切换与配额监控桌面工具
+- [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) — 面向AI编码agent的本地优先搜索/爬取/缓存网络工具
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) — 统一存储metrics/logs/traces的云原生可观测性数据库
+
 <!-- 每次运行在这里追加一节，格式（务必写成 Markdown 链接，不要写没有链接的纯文本 owner/repo）：
 ## YYYY-MM-DD
 - [owner/repo](https://github.com/owner/repo) — 一句话说明
