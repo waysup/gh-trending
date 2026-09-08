@@ -219,3 +219,18 @@
 - MakazhanAlpamys/Soup — YAML配置驱动的LLM微调工具
 - jingyaogong/minimind — 从零训练迷你大模型的教学项目
 - paperclipai/paperclip — AI agent团队化管理应用
+
+## 2026-09-08
+- [entireio/cli](https://github.com/entireio/cli) — 把AI agent编码会话作为git checkpoint持久化，用于审计追溯与团队交接
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 覆盖68个子agent、286个技能的Claude Code等编程助手工程工作流优化系统
+- [mukul975/cve-mcp-server](https://github.com/mukul975/cve-mcp-server) — 聚合24个安全数据源的CVE漏洞情报MCP服务器
+- [Tencent/WeKnora](https://github.com/Tencent/WeKnora) — 腾讯开源LLM知识平台，支持RAG问答/ReAct agent/自维护Wiki
+- [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) — 完全自主的AI多agent渗透测试系统
+- [bytedance/deer-flow](https://github.com/bytedance/deer-flow) — 字节跳动开源的长时程SuperAgent研究编码执行框架
+- [openai/skills](https://github.com/openai/skills) — OpenAI官方Codex技能目录
+- [huggingface/funes](https://github.com/huggingface/funes) — Hugging Face推出的AI agent会话持久化可搜索记忆库(Rust)
+- [mudler/LocalAI](https://github.com/mudler/LocalAI) — 开源本地AI推理引擎，支持任意硬件运行LLM/视觉/语音/图像模型
+- [moby/moby](https://github.com/moby/moby) — Docker核心容器引擎项目，今日罕见重回trending
+- [bin456789/reinstall](https://github.com/bin456789/reinstall) — 一键重装VPS操作系统的运维脚本
+- [Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows) — 收录的n8n自动化工作流合集
+- [garrytan/gstack](https://github.com/garrytan/gstack) — YC总裁开源的23个Claude Code工作流工具集，模拟虚拟工程团队全流程
