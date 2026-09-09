@@ -1,5 +1,18 @@
 # 推荐日志
 
+## 2026-09-09
+- [stacklok/toolhive](https://github.com/stacklok/toolhive) — 企业级MCP服务器安全托管平台，提供网关/注册表/K8s运行时与审计能力
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) — 把高置信度积压任务自动转化为可审查PR的工程自动化工厂
+- [obra/superpowers](https://github.com/obra/superpowers) — 面向AI编码agent的完整软件开发方法论与技能框架，强调先设计后编码
+- [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) — 腾讯开源的团队级AI原生能力管理CLI，统一分发技能/规则/知识库
+- [Project-HAMi/HAMi](https://github.com/Project-HAMi/HAMi) — CNCF孵化的Kubernetes异构GPU虚拟化共享调度项目
+- [quickwit-oss/quickwit](https://github.com/quickwit-oss/quickwit) — Rust编写的云原生可观测性搜索引擎，日志/追踪场景比ES更省成本
+- [ollama/ollama](https://github.com/ollama/ollama) — 本地运行大模型工具，近期新增Kimi-K2.6/GLM-5.2等模型支持
+- [microsoft/markitdown](https://github.com/microsoft/markitdown) — 微软官方文件/办公文档转Markdown工具，便于喂给LLM处理
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) — 内置原生AI能力的开源工作流自动化平台
+- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) — 让编码agent输出更直接不绕弯的Claude Code技能，今日trending榜首
+- [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — 从零学习AI工程的系统化教学资源
+
 ## 2026-09-06
 - [github/github-mcp-server](https://github.com/github/github-mcp-server) — GitHub官方MCP服务器，让AI agent直接操作Issue/PR/CI/Actions
 - [kagent-dev/kagent](https://github.com/kagent-dev/kagent) — 基于K8s CRD的云原生Agentic AI平台，可用于AIOps故障诊断与自愈
