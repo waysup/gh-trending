@@ -1,5 +1,20 @@
 # 推荐日志
 
+## 2026-09-10
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — AI驱动的代码审查CLI工具，可集成CI流水线做PR自动审查
+- [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect) — 把本地AI coding agent桥接到飞书/Slack/Telegram等IM平台
+- [github/spec-kit](https://github.com/github/spec-kit) — GitHub官方规范驱动开发(SDD)工具包，指导AI agent按规范开发
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) — 让AI agent像人一样操作浏览器完成自动化任务
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) — 自托管的多AI编码agent控制台与自动化工作流平台
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 面向Claude Code等agent的38种编辑级图表生成技能
+- [vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop) — Electron+Rust打造的本地优先AI编码agent桌面客户端
+- [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) — 多智能体LLM金融交易决策框架
+- [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) — 快速可本地部署的AI应用记忆引擎
+- [google/magika](https://github.com/google/magika) — Google推出的AI驱动文件类型检测工具
+- [authelia/authelia](https://github.com/authelia/authelia) — 支持后量子加密的开源SSO/MFA认证网关
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) — 云原生监控标准工具，罕见重回trending
+- [experientiallabs/experiential](https://github.com/experientiallabs/experiential) — 零加价自托管的多模型LLM网关
+
 ## 2026-09-09
 - [stacklok/toolhive](https://github.com/stacklok/toolhive) — 企业级MCP服务器安全托管平台，提供网关/注册表/K8s运行时与审计能力
 - [superplanehq/superplane](https://github.com/superplanehq/superplane) — 把高置信度积压任务自动转化为可审查PR的工程自动化工厂
