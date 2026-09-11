@@ -96,6 +96,21 @@
 - [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) — 面向AI编码agent的本地优先搜索/爬取/缓存网络工具
 - [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) — 统一存储metrics/logs/traces的云原生可观测性数据库
 
+## 2026-09-11
+- [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) — 输入本地硬件配置即可推荐可运行的开源大模型与量化方案的CLI工具
+- [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) — 统一352个供应商1200+模型、支持自动故障转移的开源AI网关
+- [github/copilot-cli](https://github.com/github/copilot-cli) — GitHub官方推出的终端AI编码agent CLI
+- [kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes) — Git push前拦截的AI代码质量门禁工具
+- [github/gh-aw](https://github.com/github/gh-aw) — GitHub Agentic Workflows，用AI agent自动处理Issue/PR的CI/CD工作流框架
+- [vercel-labs/skills](https://github.com/vercel-labs/skills) — Vercel官方推出的开放式AI agent技能分发CLI工具(npx skills)
+- [JustVugg/colibri](https://github.com/JustVugg/colibri) — 纯C语言零依赖实现，让消费级硬件运行前沿MoE大模型
+- [traycerai/traycer](https://github.com/traycerai/traycer) — 面向多AI编码agent的编排指挥中枢平台
+- [letta-ai/letta-code](https://github.com/letta-ai/letta-code) — 具备记忆与身份持久化能力的有状态AI编码agent
+- [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) — K8s官方SIG推出的AI agent隔离沙箱工作负载管理方案
+- [t8y2/dbx](https://github.com/t8y2/dbx) — 支持90+数据库、新增AI/MCP能力的Rust跨平台数据库客户端
+- [gpustack/gpustack](https://github.com/gpustack/gpustack) — GPU集群管理器，用于AI模型服务与按需GPU实例调度
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 用HTML编写内容并直接渲染成视频，专为AI agent设计的内容生成工具
+
 <!-- 每次运行在这里追加一节，格式（务必写成 Markdown 链接，不要写没有链接的纯文本 owner/repo）：
 ## YYYY-MM-DD
 - [owner/repo](https://github.com/owner/repo) — 一句话说明
