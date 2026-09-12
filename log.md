@@ -118,6 +118,21 @@
 同样地，每次运行结束发给用户的最终消息里，提到的每个项目名也必须写成 Markdown 可点击链接 `[owner/repo](https://github.com/owner/repo)`，不要出现纯文本项目名（2026-09-04 用户已反馈过这一点，此为长期要求，之后不要再问）。
 -->
 
+## 2026-09-12
+- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) — Grafana官方MCP服务器，让AI agent直接查询监控数据辅助故障排查
+- [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) — 面向并行AI agent工作流设计的Git worktree管理CLI
+- [dagucloud/dagu](https://github.com/dagucloud/dagu) — 轻量级自托管工作流编排引擎，可替代重量级调度系统
+- [akitaonrails/ai-usagebar](https://github.com/akitaonrails/ai-usagebar) — 监控Claude/GPT等AI工具用量与额度的Waybar桌面组件
+- [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) — 快速本地优先的microVM沙箱运行时，用于安全隔离执行
+- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — 基于真实数据的浏览器3D地球间谍卫星可视化模拟器
+- [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) — Rust编写的可并行运行任意模型的研究agent框架
+- [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) — 支持600+语言的高质量语音克隆TTS
+- [a2aproject/A2A](https://github.com/a2aproject/A2A) — Agent2Agent开放协议，实现跨agent应用互操作
+- [NVIDIA/garak](https://github.com/NVIDIA/garak) — NVIDIA推出的LLM漏洞扫描器
+- [cursor/plugins](https://github.com/cursor/plugins) — Cursor官方插件规范与官方插件集合
+- [googleworkspace/cli](https://github.com/googleworkspace/cli) — 统一操作Drive/Gmail/日历/表格等的Google Workspace命令行工具(Rust)
+- [HakanSeven12/OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio) — Rust编写的开源CAD应用，支持2D/3D绘图与DWG/DXF格式
+
 ## 2026-09-03
 - VictoriaMetrics/VictoriaMetrics — 兼容Prometheus协议的高性能时序监控数据库，可作长期存储/降本方案
 - cilium/cilium — 基于eBPF的K8s网络与可观测性/安全平台，无侵入获取流量数据
