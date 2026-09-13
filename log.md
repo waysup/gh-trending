@@ -118,6 +118,20 @@
 同样地，每次运行结束发给用户的最终消息里，提到的每个项目名也必须写成 Markdown 可点击链接 `[owner/repo](https://github.com/owner/repo)`，不要出现纯文本项目名（2026-09-04 用户已反馈过这一点，此为长期要求，之后不要再问）。
 -->
 
+## 2026-09-13
+- [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) — 支持800+密钥类型检测与在线验证的凭证泄露扫描工具，可集成CI/CD做密钥门禁
+- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) — 把技术书籍/文档PDF转成结构化Claude Code技能，按需加载章节省token
+- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) — 让编码agent输出更直接不绕弯的技能，今日重回trending涨星最快
+- [raine/workmux](https://github.com/raine/workmux) — 结合Git worktree与tmux的零摩擦并行开发/多AI agent编排工具
+- [facebook/pyrefly](https://github.com/facebook/pyrefly) — Meta推出的高性能Python类型检查器与语言服务器，可提速CI类型检查
+- [kserve/kserve](https://github.com/kserve/kserve) — Kubernetes上的多框架分布式模型推理服务平台
+- [jordan-gibbs/hyperresearch](https://github.com/jordan-gibbs/hyperresearch) — agent驱动的网络调研知识库合成工具，今日涨星显著
+- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) — 收集主流AI模型泄露系统提示词的资料库
+- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — Google官方发布的Gemini API/SDK技能目录
+- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — 收录100+开源AI agent与RAG应用的合集
+- [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) — 完全自主执行复杂渗透测试任务的多AI agent系统(Go实现)
+- [obot-platform/obot](https://github.com/obot-platform/obot) — 面向企业的AI治理平台，管理AI agent的权限与合规
+
 ## 2026-09-12
 - [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) — Grafana官方MCP服务器，让AI agent直接查询监控数据辅助故障排查
 - [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) — 面向并行AI agent工作流设计的Git worktree管理CLI
