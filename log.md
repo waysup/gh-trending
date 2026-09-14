@@ -306,3 +306,17 @@
 - [bin456789/reinstall](https://github.com/bin456789/reinstall) — 一键重装VPS操作系统的运维脚本
 - [Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows) — 收录的n8n自动化工作流合集
 - [garrytan/gstack](https://github.com/garrytan/gstack) — YC总裁开源的23个Claude Code工作流工具集，模拟虚拟工程团队全流程
+
+## 2026-09-14
+- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) — Claude Code配置模板与AI会话监控CLI工具集
+- [git-ai-project/git-ai](https://github.com/git-ai-project/git-ai) — 基于Git Notes追踪AI生成代码归属与占比的Git扩展
+- [microsoft/AI-Engineering-Coach](https://github.com/microsoft/AI-Engineering-Coach) — 微软官方VS Code扩展，分析AI编程会话效率并检测反模式
+- [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) — 经Snyk安全扫描验证的AI编码agent技能注册表
+- [nektos/act](https://github.com/nektos/act) — 本地运行GitHub Actions的CLI工具，加速CI/CD调试
+- [JustVugg/colibri](https://github.com/JustVugg/colibri) — 纯C语言零依赖实现，让消费级硬件运行前沿MoE大模型
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) — 开源ElevenLabs替代品，支持646种语言声音克隆与视频配音
+- [ColeMurray/background-agents](https://github.com/ColeMurray/background-agents) — 受Ramp Inspect启发的开源后台编码agent托管系统
+- [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) — 为Claude设计的攻防安全技能库
+- [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) — 跨社交网络批量查找用户名的OSINT工具，今日重回trending
+- [mattpocock/dictionary-of-ai-coding](https://github.com/mattpocock/dictionary-of-ai-coding) — 用通俗语言解释AI编码术语的词典项目
+- [charmbracelet/crush](https://github.com/charmbracelet/crush) — Charm团队推出的agentic终端编码工具
