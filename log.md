@@ -320,3 +320,17 @@
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) — 跨社交网络批量查找用户名的OSINT工具，今日重回trending
 - [mattpocock/dictionary-of-ai-coding](https://github.com/mattpocock/dictionary-of-ai-coding) — 用通俗语言解释AI编码术语的词典项目
 - [charmbracelet/crush](https://github.com/charmbracelet/crush) — Charm团队推出的agentic终端编码工具
+
+## 2026-09-15
+- [pranshuparmar/witr](https://github.com/pranshuparmar/witr) — 反向追溯任意进程/端口/容器/文件启动来源的排障CLI工具
+- [operacle/checkcle](https://github.com/operacle/checkcle) — 自托管全栈实时监控告警平台
+- [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — 网页内容变更检测与多渠道告警工具
+- [pacifio/atlas](https://github.com/pacifio/atlas) — 多AI编码agent变更追踪与统一查询的源码管理工具
+- [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) — 把杂乱文档转成可检索知识库的跨平台桌面应用
+- [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) — 面向并行AI agent工作流设计的Git worktree管理CLI
+- [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) — 基于文件的AI编码agent崩溃不丢的持久化任务规划方案
+- [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) — 腾讯云推出的团队级AI agent共享记忆中枢
+- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE社区一键部署/管理脚本合集
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 让AI agent零API费用跨平台读取搜索互联网信息的工具
+- [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) — 把编码agent改造成自动化调研agent的Rust框架
+- [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate) — 统一调度多个AI agent协作完成任务的编排CLI
