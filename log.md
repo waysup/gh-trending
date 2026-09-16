@@ -334,3 +334,16 @@
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 让AI agent零API费用跨平台读取搜索互联网信息的工具
 - [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) — 把编码agent改造成自动化调研agent的Rust框架
 - [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate) — 统一调度多个AI agent协作完成任务的编排CLI
+
+## 2026-09-16
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 阿里开源AI代码审查CLI，混合架构+多语言规则集，可接入CI/CD做代码审查网关
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) — Rust编写的CLI代理，通过压缩命令输出为AI编码工具节省60-90% token消耗
+- [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) — Google官方MCP服务器，让AI agent安全访问30+种企业数据库
+- [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) — Go+SvelteKit编写的现代化Docker容器管理平台
+- [openai/codex](https://github.com/openai/codex) — OpenAI官方推出的终端AI编码agent CLI（Rust实现）
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 面向真实工程师的AI agent技能集合，今日涨星显著
+- [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat) — 支持Agent/MCP/多模型的自托管ChatGPT替代品
+- [e2b-dev/runtime](https://github.com/e2b-dev/runtime) — E2B推出的云端AI agent沙箱运行时
+- [rustfs/rustfs](https://github.com/rustfs/rustfs) — Rust编写的高性能S3兼容对象存储，小文件场景比MinIO快2.3倍
+- [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) — NSA开源的软件逆向工程框架，今日重回trending
+- [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) — 多智能体LLM金融交易框架
