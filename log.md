@@ -347,3 +347,16 @@
 - [rustfs/rustfs](https://github.com/rustfs/rustfs) — Rust编写的高性能S3兼容对象存储，小文件场景比MinIO快2.3倍
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) — NSA开源的软件逆向工程框架，今日重回trending
 - [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) — 多智能体LLM金融交易框架
+
+## 2026-09-17
+- [openobserve/openobserve](https://github.com/openobserve/openobserve) — 开源云原生可观测性平台，日志/指标/追踪统一，存储成本比ES低140倍
+- [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) — K8s官方新增Sandbox CRD，管理AI agent等有状态隔离工作负载
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — Cloudflare出品的多阶段安全审计AI agent技能，含独立验证机制
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — 压缩AI编码助手输入输出内容的token优化代理，节省30%+ token成本
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) — 支持原生AI节点的工作流自动化平台，400+集成
+- [a2aproject/A2A](https://github.com/a2aproject/A2A) — Agent2Agent协议，定义AI agent间互操作标准
+- [MemTensor/MemOS](https://github.com/MemTensor/MemOS) — 面向LLM/AI agent的自演进记忆操作系统
+- [obra/superpowers](https://github.com/obra/superpowers) — Agentic技能框架与软件开发方法论
+- [TencentCloud/Octop](https://github.com/TencentCloud/Octop) — 自托管多用户多智能体AI助手
+- [reconurge/flowsint](https://github.com/reconurge/flowsint) — 面向网络安全分析师的图形化调查平台
+- [timhartmann7/omnyssh](https://github.com/timhartmann7/omnyssh) — 键盘驱动的SSH连接管理TUI工具
