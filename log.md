@@ -360,3 +360,18 @@
 - [TencentCloud/Octop](https://github.com/TencentCloud/Octop) — 自托管多用户多智能体AI助手
 - [reconurge/flowsint](https://github.com/reconurge/flowsint) — 面向网络安全分析师的图形化调查平台
 - [timhartmann7/omnyssh](https://github.com/timhartmann7/omnyssh) — 键盘驱动的SSH连接管理TUI工具
+
+## 2026-09-18
+- [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) — 开源AI SRE agent框架，自动关联日志/指标/追踪做故障根因诊断
+- [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) — 让Claude通过MCP直接操作本地文件系统与终端的桌面助手
+- [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) — OTel Collector社区扩展组件库，新增大量receiver/exporter
+- [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) — 让AI agent复用已登录浏览器会话完成自动化操作的桥接工具
+- [temporalio/temporal](https://github.com/temporalio/temporal) — 支持持久化执行的工作流编排引擎服务
+- [cline/cline](https://github.com/cline/cline) — 可作为SDK/IDE插件/CLI使用的自主编码agent
+- [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) — 把编码agent转变为科研文献研究agent的框架
+- [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) — NVIDIA推出的自主AI agent安全隔离运行时
+- [llm-d/llm-d](https://github.com/llm-d/llm-d) — 面向Kubernetes的分布式LLM推理加速项目
+- [google-research/timesfm](https://github.com/google-research/timesfm) — Google时间序列预测基础模型
+- [cilium/cilium](https://github.com/cilium/cilium) — 基于eBPF的云原生网络/安全/可观测性平台，今日重回trending
+- [MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) — 系统化的DevOps学习路线图资源仓库
+- [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — Anthropic官方Claude Cowork知识工作者插件仓库
