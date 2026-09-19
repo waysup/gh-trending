@@ -111,6 +111,20 @@
 - [gpustack/gpustack](https://github.com/gpustack/gpustack) — GPU集群管理器，用于AI模型服务与按需GPU实例调度
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 用HTML编写内容并直接渲染成视频，专为AI agent设计的内容生成工具
 
+## 2026-09-19
+- [coder/coder](https://github.com/coder/coder) — 自托管云开发环境与AI编码agent平台，支持团队级模型治理/成本追踪/审计日志
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — 覆盖开发全流程的25个生产级Agent Skills库，适配Claude Code等70+编码agent工具
+- [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) — 基于Tree-sitter的本地代码知识图谱，通过MCP为AI代码审查提供精准上下文，省token 65倍
+- [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) — 把多个AI账号/模型统一包装成OpenAI兼容API的代理网关，支持OAuth多账号轮询与故障转移
+- [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) — Kubernetes原生批处理/GPU任务队列管理系统，支持优先级、公平调度与多集群
+- [anthropics/claude-code](https://github.com/anthropics/claude-code) — Claude Code终端AI编码agent，今日重回trending热榜
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) — 轻量级规范驱动开发(SDD)框架，让AI编码助手写代码前先对齐规范
+- [felinics/Memoh](https://github.com/felinics/Memoh) — 给每个AI agent配备独立云端"电脑"与跨会话长期记忆的多agent平台
+- [lancedb/lancedb](https://github.com/lancedb/lancedb) — 面向多模态AI的嵌入式向量检索库，支持向量/全文/SQL混合查询
+- [EpicGames/lore](https://github.com/EpicGames/lore) — Epic Games开源的下一代版本控制系统，专为代码+大型二进制资产协作设计
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) — 本地大模型训练/推理效率工具，今日涨星显著
+- [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) — 微软开源的轻量级强化学习框架，用于训练优化AI agent能力
+
 <!-- 每次运行在这里追加一节，格式（务必写成 Markdown 链接，不要写没有链接的纯文本 owner/repo）：
 ## YYYY-MM-DD
 - [owner/repo](https://github.com/owner/repo) — 一句话说明
