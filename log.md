@@ -125,6 +125,19 @@
 - [unslothai/unsloth](https://github.com/unslothai/unsloth) — 本地大模型训练/推理效率工具，今日涨星显著
 - [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) — 微软开源的轻量级强化学习框架，用于训练优化AI agent能力
 
+## 2026-09-20
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — Cloudflare开源的多阶段AI安全审计Agent Skill，发现结果可机器验证，今日trending日榜第一
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 阿里开源的混合架构（确定性引擎+Agent）代码审查工具，token消耗仅为纯Agent方案的1/9
+- [grafana/gcx](https://github.com/grafana/gcx) — Grafana官方CLI，专为AI agent优化的输出格式，可让agent直接查询告警/指标/日志并管理仪表板
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — 通过精简语言压缩AI编码agent输入输出的token节省代理，实测输入token减少约33%
+- [mem0ai/mem0](https://github.com/mem0ai/mem0) — 广泛使用的AI agent持久记忆层，支持向量+图混合存储
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) — 内置原生AI能力的开源工作流自动化平台，今日重回trending
+- [weave-os/router](https://github.com/weave-os/router) — 基于语义聚类评分的LLM模型路由代理，宣称降低40-70%推理成本
+- [yyjeqhc/webcodex](https://github.com/yyjeqhc/webcodex) — 用Rust实现的云端AI agent开发环境提供工具，让agent在真实机器上编码
+- [karmada-io/karmada](https://github.com/karmada-io/karmada) — CNCF多云多集群Kubernetes编排项目，今日重回trending
+- [warp-tech/warpgate](https://github.com/warp-tech/warpgate) — Rust编写的无客户端SSH/HTTPS/数据库/RDP零信任堡垒机
+- [trycua/cua](https://github.com/trycua/cua) — 开源computer-use 2.0基础设施，支持跨系统agent集群训练与评测
+
 <!-- 每次运行在这里追加一节，格式（务必写成 Markdown 链接，不要写没有链接的纯文本 owner/repo）：
 ## YYYY-MM-DD
 - [owner/repo](https://github.com/owner/repo) — 一句话说明
