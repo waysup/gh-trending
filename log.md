@@ -402,3 +402,18 @@
 - [cilium/cilium](https://github.com/cilium/cilium) — 基于eBPF的云原生网络/安全/可观测性平台，今日重回trending
 - [MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) — 系统化的DevOps学习路线图资源仓库
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — Anthropic官方Claude Cowork知识工作者插件仓库
+
+## 2026-09-21
+- [dagger/dagger](https://github.com/dagger/dagger) — 用代码定义、本地/CI/云端统一运行的可移植CI/CD自动化引擎
+- [henrygd/beszel](https://github.com/henrygd/beszel) — 轻量级自托管服务器监控，支持历史数据、Docker状态与告警
+- [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — 从AI编码agent历史会话中提取的跨会话共享记忆工具
+- [browser-use/browser-harness](https://github.com/browser-use/browser-harness) — 让LLM自愈式完成任意网页任务的自动化框架
+- [docling-project/docling](https://github.com/docling-project/docling) — 面向生成式AI场景的文档结构化解析工具
+- [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) — X开源的"For You"推荐信息流核心排序算法
+- [cloudflare/quiche](https://github.com/cloudflare/quiche) — Cloudflare出品的QUIC传输协议与HTTP/3实现
+- [HelixDB/helix-db](https://github.com/HelixDB/helix-db) — 内置向量与全文检索能力的Rust图数据库
+- [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) — AI时代的记忆与上下文引擎
+- [browserbase/stagehand](https://github.com/browserbase/stagehand) — 让AI agent浏览、提取数据、操作任意网站的SDK
+- [smol-machines/smolvm](https://github.com/smol-machines/smolvm) — 可分支的轻量级agent安全沙箱虚拟机
+- [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) — 一键生成GitHub仓库交互式架构图
+- [superdurable/dex](https://github.com/superdurable/dex) — 基于Temporal/Cadence的持久化执行框架
