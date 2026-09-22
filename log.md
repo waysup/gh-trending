@@ -417,3 +417,18 @@
 - [smol-machines/smolvm](https://github.com/smol-machines/smolvm) — 可分支的轻量级agent安全沙箱虚拟机
 - [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) — 一键生成GitHub仓库交互式架构图
 - [superdurable/dex](https://github.com/superdurable/dex) — 基于Temporal/Cadence的持久化执行框架
+
+## 2026-09-22
+- [nklmilojevic/sofka](https://github.com/nklmilojevic/sofka) — Rust编写的K8s TUI工具，内置Flux/Argo CD支持与证据化故障诊断
+- [Dicklesworthstone/destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard) — 拦截AI agent执行危险git/shell命令的高性能钩子
+- [QuantumNous/new-api](https://github.com/QuantumNous/new-api) — 自托管AI网关，统一管理多厂商模型路由/配额/成本
+- [feigeCode/navop](https://github.com/feigeCode/navop) — Rust+GPUI打造的数据库/SSH/SFTP/终端一体化运维工作台
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 面向真实工程工作的Claude Code等AI编码agent技能库
+- [anthropics/claude-code](https://github.com/anthropics/claude-code) — Anthropic官方终端agentic编码助手，今日再登trending
+- [trycua/cua](https://github.com/trycua/cua) — 跨OS agent fleet的computer-use自动化框架
+- [coder/coder](https://github.com/coder/coder) — 为开发者与AI agent提供安全云端开发环境的平台
+- [earendil-works/pi](https://github.com/earendil-works/pi) — 统一LLM API/agent loop/TUI/编码CLI的agent工具包
+- [pola-rs/polars](https://github.com/pola-rs/polars) — Rust编写的超快速DataFrame查询引擎
+- [vercel-labs/json-render](https://github.com/vercel-labs/json-render) — Vercel推出的生成式UI框架
+- [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) — 基于Tauri的现代代理客户端GUI
+- [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) — 本地优先记忆的开源agent工作流框架
