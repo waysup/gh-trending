@@ -145,6 +145,20 @@
 同样地，每次运行结束发给用户的最终消息里，提到的每个项目名也必须写成 Markdown 可点击链接 `[owner/repo](https://github.com/owner/repo)`，不要出现纯文本项目名（2026-09-04 用户已反馈过这一点，此为长期要求，之后不要再问）。
 -->
 
+## 2026-09-23
+- [google/ax](https://github.com/google/ax) — Google开源的智能体编排运行时，基于K8s提供Task/Workspace/Gateway/Model四原语管理自主agent工作负载
+- [skyhook-io/radar](https://github.com/skyhook-io/radar) — 单二进制免安装的K8s可观测UI，内置MCP server让AI agent直接做集群诊断与安全审计
+- [Nasiko-Labs/nasiko](https://github.com/Nasiko-Labs/nasiko) — Rust编写的AI agent控制平面，统一路由/密钥隔离/可观测/限流管理多agent系统
+- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) — Claude Code配置模板与会话监控CLI，一键安装agent/命令/MCP并做团队级用量分析
+- [stablyai/orca](https://github.com/stablyai/orca) — 支持跨桌面/移动/远程环境管理并行agent集群的智能开发环境(ADE)，今日涨星显著
+- [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native) — TS框架，让AI agent与UI共享同一套操作层(action)构建智能体应用
+- [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) — Rust实现的跨AI编码agent厂商长期记忆与交接方案，今日涨星显著
+- [hydra-db/hydradb](https://github.com/hydra-db/hydradb) — 基于对象存储的高性能图数据库，今日涨星显著
+- [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch) — 从数据下载到文本生成的完整LLM训练流程教学项目
+- [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) — AI驱动的视频高光片段自动提取与剪辑工具，今日涨星显著
+- [0xNyk/council-of-high-intelligence](https://github.com/0xNyk/council-of-high-intelligence) — 跨多个AI平台做多模型协商决策的工具
+- [yynxxxxx/Codex-X](https://github.com/yynxxxxx/Codex-X) — OpenAI Codex可视化管理工具，支持多供应商切换与跨平台使用
+
 ## 2026-09-13
 - [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) — 支持800+密钥类型检测与在线验证的凭证泄露扫描工具，可集成CI/CD做密钥门禁
 - [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) — 把技术书籍/文档PDF转成结构化Claude Code技能，按需加载章节省token
