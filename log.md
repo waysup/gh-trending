@@ -145,6 +145,20 @@
 同样地，每次运行结束发给用户的最终消息里，提到的每个项目名也必须写成 Markdown 可点击链接 `[owner/repo](https://github.com/owner/repo)`，不要出现纯文本项目名（2026-09-04 用户已反馈过这一点，此为长期要求，之后不要再问）。
 -->
 
+## 2026-09-24
+- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) — Grafana官方MCP服务器，让AI agent直接查询告警/指标/日志辅助故障排查
+- [DaoCloud/public-image-mirror](https://github.com/DaoCloud/public-image-mirror) — 国内容器镜像加速服务，解决CI/CD与K8s拉取Docker Hub等镜像慢/失败问题
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — 为Claude Code等AI编码agent加装持久化记忆层，跨会话复用项目上下文
+- [zzet/gortex](https://github.com/zzet/gortex) — 支持257种语言的高性能代码智能引擎，面向AI agent与IDE设计
+- [github/gh-stack](https://github.com/github/gh-stack) — GitHub官方Stacked PR管理工具，把大改动拆成分层可审查的PR链
+- [obra/superpowers](https://github.com/obra/superpowers) — 强调先设计后编码的Agentic技能框架与软件开发方法论，长期霸榜
+- [dream-num/univer](https://github.com/dream-num/univer) — 定位AI Agent的Office Harness，统一支持表格/文档/幻灯片/PDF等
+- [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) — 面向AI agent与生成式UI的前端框架，支持React/Angular/Slack等多端
+- [kubernetes-sigs/karpenter](https://github.com/kubernetes-sigs/karpenter) — K8s官方SIG推出的灵活高效节点自动伸缩器，今日重回trending
+- [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap) — 为本地OpenAI/Anthropic兼容server提供可靠模型热切换能力
+- [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) — 收录817个结构化网络安全技能、映射6大框架的AI agent技能库
+- [moghtech/komodo](https://github.com/moghtech/komodo) — Rust编写的多服务器构建部署管理工具
+
 ## 2026-09-23
 - [google/ax](https://github.com/google/ax) — Google开源的智能体编排运行时，基于K8s提供Task/Workspace/Gateway/Model四原语管理自主agent工作负载
 - [skyhook-io/radar](https://github.com/skyhook-io/radar) — 单二进制免安装的K8s可观测UI，内置MCP server让AI agent直接做集群诊断与安全审计
