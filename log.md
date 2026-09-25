@@ -460,3 +460,18 @@
 - [vercel-labs/json-render](https://github.com/vercel-labs/json-render) — Vercel推出的生成式UI框架
 - [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) — 基于Tauri的现代代理客户端GUI
 - [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) — 本地优先记忆的开源agent工作流框架
+
+## 2026-09-25
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — 把任意GUI软件自动转换为Agent-Native命令行工具的框架
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) — 跨平台桌面应用，统一管理9种AI编码助手的配置与账户切换
+- [maximhq/bifrost](https://github.com/maximhq/bifrost) — 高性能AI网关，统一23+模型提供商，微秒级延迟与语义缓存
+- [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) — Go+SvelteKit编写的现代化Docker容器管理平台，今日重回trending
+- [openfga/openfga](https://github.com/openfga/openfga) — 仿Google Zanzibar的高性能ReBAC细粒度授权引擎
+- [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) — 具备持续学习能力的Agent Memory系统，采用仿生记忆结构
+- [agent-substrate/substrate](https://github.com/agent-substrate/substrate) — 安全优先的Agent执行运行时，实现10倍于容器的部署密度
+- [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) — 支持量化/蒸馏/剪枝/NAS的模型优化库
+- [pydantic/monty](https://github.com/pydantic/monty) — Rust编写的AI代码执行安全沙箱，启动延迟低于1毫秒
+- [mvt-project/mvt](https://github.com/mvt-project/mvt) — 大赦国际出品的移动设备间谍软件取证工具集
+- [experientiallabs/experiential](https://github.com/experientiallabs/experiential) — 开源LLM网关，支持多模型统一路由与成本治理
+- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) — 集成LSP/DAP实现IDE级代码智能的开源终端编码agent
+- [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) — 基于YAML模板的高速可定制漏洞扫描器，今日重回trending
