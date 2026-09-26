@@ -475,3 +475,18 @@
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential) — 开源LLM网关，支持多模型统一路由与成本治理
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) — 集成LSP/DAP实现IDE级代码智能的开源终端编码agent
 - [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) — 基于YAML模板的高速可定制漏洞扫描器，今日重回trending
+
+## 2026-09-26
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome官方DevTools MCP服务器，让AI agent直接调用浏览器调试/性能分析能力
+- [microsoft/azure-skills](https://github.com/microsoft/azure-skills) — 微软官方Azure场景技能与MCP配置库，示范云运维SOP如何封装成Agent Skill
+- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) — Claude Code配置模板与团队级用量监控CLI，可一键分发agent配置并统计成本
+- [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — 让Claude Code/Codex/Cursor/Copilot CLI等多AI编码agent共享同一份项目记忆
+- [google/ax](https://github.com/google/ax) — Google开源的K8s原生智能体编排运行时，用四原语管理自主agent工作负载
+- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) — 企业内部AI agent统一管理台应用，今日涨星超2000
+- [stablyai/orca](https://github.com/stablyai/orca) — 支持跨设备管理并行AI编码agent集群的智能开发环境(ADE)
+- [hydra-db/hydradb](https://github.com/hydra-db/hydradb) — 基于对象存储的Rust高性能图数据库
+- [qdrant/qdrant](https://github.com/qdrant/qdrant) — Rust编写的高性能向量数据库，RAG/Agent记忆类应用常用底层存储
+- [run-llama/liteparse](https://github.com/run-llama/liteparse) — LlamaIndex团队推出的快速开源文档解析器
+- [rivet-dev/rivet](https://github.com/rivet-dev/rivet) — 为AI agent设计的有状态工作负载Actor运行时原语
+- [kelseyhightower/kubernetes-the-hard-way](https://github.com/kelseyhightower/kubernetes-the-hard-way) — 不用脚本手把手搭建K8s集群的经典教程仓库，今日重回trending
+- [DataDog/datadog-agent](https://github.com/DataDog/datadog-agent) — Datadog官方监控agent主仓库，可观测性生态风向标
