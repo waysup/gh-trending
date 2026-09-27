@@ -490,3 +490,17 @@
 - [rivet-dev/rivet](https://github.com/rivet-dev/rivet) — 为AI agent设计的有状态工作负载Actor运行时原语
 - [kelseyhightower/kubernetes-the-hard-way](https://github.com/kelseyhightower/kubernetes-the-hard-way) — 不用脚本手把手搭建K8s集群的经典教程仓库，今日重回trending
 - [DataDog/datadog-agent](https://github.com/DataDog/datadog-agent) — Datadog官方监控agent主仓库，可观测性生态风向标
+
+## 2026-09-27
+- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) — Grafana官方MCP服务器，让AI agent直接查询仪表板/告警/多源监控数据
+- [openbao/openbao](https://github.com/openbao/openbao) — HashiCorp Vault的开源分支，社区治理的密钥/证书管理系统
+- [docker/docker-agent](https://github.com/docker/docker-agent) — Docker官方推出的YAML声明式AI agent构建与运行时
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) — Anthropic官方Claude Code插件市场目录
+- [github/copilot-cli](https://github.com/github/copilot-cli) — GitHub官方终端AI编程agent CLI
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) — 隐私优先、本地运行、跨20+平台的开源AI助手，今日新晋trending
+- [dream-num/univer](https://github.com/dream-num/univer) — 面向AI agent的一体化Office文档处理框架(表格/文档/PPT/PDF)
+- [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) — 涵盖K8s/云平台/监控/CI-CD的DevOps面试与自学习题库
+- [gastownhall/beads](https://github.com/gastownhall/beads) — 面向AI编码agent的分布式图结构任务追踪工具(Go+Dolt)
+- [jdx/mise](https://github.com/jdx/mise) — Rust编写的开发工具版本/环境变量/任务运行一体化管理器
+- [block/buzz](https://github.com/block/buzz) — 基于Nostr协议、人类与AI agent共处的自托管团队协作工作区
+- [bats-core/bats-core](https://github.com/bats-core/bats-core) — 面向Bash脚本的TAP兼容自动化测试框架
