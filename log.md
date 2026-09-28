@@ -504,3 +504,16 @@
 - [jdx/mise](https://github.com/jdx/mise) — Rust编写的开发工具版本/环境变量/任务运行一体化管理器
 - [block/buzz](https://github.com/block/buzz) — 基于Nostr协议、人类与AI agent共处的自托管团队协作工作区
 - [bats-core/bats-core](https://github.com/bats-core/bats-core) — 面向Bash脚本的TAP兼容自动化测试框架
+
+## 2026-09-28
+- [dagucloud/dagu](https://github.com/dagucloud/dagu) — Go编写的自托管工作流编排引擎，单二进制YAML定义DAG，替代Airflow/裸cron
+- [feigeCode/navop](https://github.com/feigeCode/navop) — Rust+GPUI打造的数据库/SSH/SFTP/远程桌面/监控/AI一体化运维工作台
+- [pacifio/atlas](https://github.com/pacifio/atlas) — 面向AI编码agent的源码控制系统，检查点关联提示词/工具调用/文件变更
+- [mvschwarz/openrig](https://github.com/mvschwarz/openrig) — 多agent编排系统，用YAML统一管理Claude Code与Codex团队协作
+- [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) — 具备学习能力的AI agent长期记忆系统
+- [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — 从数学基础到生产部署的完整开源AI工程课程
+- [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) — 查找/验证/分析泄露凭据的安全扫描工具
+- [git-bug/git-bug](https://github.com/git-bug/git-bug) — 集成于git的分布式离线优先bug追踪器
+- [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) — 面向移动端自动化与抓取的MCP服务器，今日重回trending
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 面向AI agent设计的HTML转视频渲染工具
+- [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) — 支持量化/蒸馏/剪枝/NAS的模型优化库
