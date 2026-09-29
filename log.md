@@ -517,3 +517,18 @@
 - [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) — 面向移动端自动化与抓取的MCP服务器，今日重回trending
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 面向AI agent设计的HTML转视频渲染工具
 - [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) — 支持量化/蒸馏/剪枝/NAS的模型优化库
+
+## 2026-09-29
+- [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) — Git仓库密钥泄露检测工具，可接入CI/CD做提交前/流水线安全门禁
+- [grafana/k6](https://github.com/grafana/k6) — Grafana出品的现代负载测试工具，Go执行引擎+JS脚本，适合接入CI做性能门禁
+- [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp) — 无代码网关，把REST/SOAP/GraphQL/SQL等企业API转成AI可调用的MCP工具
+- [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) — 388个生产级Claude Code技能与代理插件库，覆盖工程/合规/运维等20个领域
+- [Rizzo-AI-Academy/rizzo-pii](https://github.com/Rizzo-AI-Academy/rizzo-pii) — 本地检测+可逆匿名化敏感信息后再发给LLM的隐私架构，本地CPU运行无需联网
+- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) — 开源AI agent管理应用，今日trending日榜前列
+- [topoteretes/cognee](https://github.com/topoteretes/cognee) — 为AI agent提供持久长期记忆的开源平台
+- [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) — 微软推出的文本空间优化器，为冻结LLM agent训练可复用技能
+- [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) — 通用AI agent框架
+- [ashhart/TensorFold](https://github.com/ashhart/TensorFold) — Apple Silicon上兼容OpenAI接口的快速LLM推理引擎
+- [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) — 整合150+网络安全工具的AI agent自动化渗透测试MCP框架
+- [hashicorp/terraform](https://github.com/hashicorp/terraform) — 基础设施代码化配置工具，经典IaC项目重回trending
+- [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) — 纯Shell实现的ACME客户端，自动化SSL/TLS证书申请与续期
