@@ -532,3 +532,18 @@
 - [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) — 整合150+网络安全工具的AI agent自动化渗透测试MCP框架
 - [hashicorp/terraform](https://github.com/hashicorp/terraform) — 基础设施代码化配置工具，经典IaC项目重回trending
 - [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) — 纯Shell实现的ACME客户端，自动化SSL/TLS证书申请与续期
+
+## 2026-09-30
+- [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) — K8s官方SIG出品的Sandbox CRD控制器，为AI agent提供隔离有状态工作负载管理
+- [temporalio/temporal](https://github.com/temporalio/temporal) — 成熟的耐久执行/工作流编排平台，自动处理重试与故障恢复
+- [oblien/openship](https://github.com/oblien/openship) — 自托管部署平台，内置CI/CD、多语言构建、SSL与监控
+- [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) — 可编程的混合模型路由系统，优化异构LLM推理成本与延迟
+- [keploy/keploy](https://github.com/keploy/keploy) — 基于eBPF流量录制回放的无代码API/集成测试工具
+- [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) — Rust编写的自治AI agent安全私有运行时
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) — 开源本地化ElevenLabs替代品，支持声音克隆与视频配音
+- [mem0ai/mem0](https://github.com/mem0ai/mem0) — AI agent与应用的记忆基础设施层
+- [infiniflow/ragflow](https://github.com/infiniflow/ragflow) — 结合检索与agent能力的RAG引擎
+- [hydra-db/hydradb](https://github.com/hydra-db/hydradb) — 基于对象存储的Rust高性能图数据库
+- [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) — 面向无向量、推理式RAG的文档索引系统
+- [obra/superpowers](https://github.com/obra/superpowers) — 大规模agentic技能框架与软件开发方法论
+- [jdx/mise](https://github.com/jdx/mise) — Rust编写的开发工具版本/环境变量/任务运行一体化管理器
