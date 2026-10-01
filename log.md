@@ -547,3 +547,18 @@
 - [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) — 面向无向量、推理式RAG的文档索引系统
 - [obra/superpowers](https://github.com/obra/superpowers) — 大规模agentic技能框架与软件开发方法论
 - [jdx/mise](https://github.com/jdx/mise) — Rust编写的开发工具版本/环境变量/任务运行一体化管理器
+
+## 2026-10-01
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 官方Chrome DevTools MCP服务器，让AI agent具备浏览器调试/性能分析能力，今日重回trending
+- [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) — AWS官方MCP服务器与Agent Skills合集，覆盖云运维自动化场景
+- [QuantumNous/new-api](https://github.com/QuantumNous/new-api) — 自托管AI网关，统一管理多厂商LLM路由/配额/成本，今日重回trending
+- [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios) — Go编写的终端窗口管理器，专为管理多个AI coding agent会话设计
+- [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) — Google官方数据库MCP服务器工具箱，让AI agent安全查询多种数据库
+- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) — 容器/K8s/IaC一体化安全漏洞扫描器
+- [zeronsh/zeron](https://github.com/zeronsh/zeron) — Rust编写的多AI编码agent统一控制面板
+- [pydantic/monty](https://github.com/pydantic/monty) — Rust实现的毫秒级启动AI代码执行安全沙箱
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 面向AI agent的网页数据抓取/搜索API
+- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — MCP协议官方维护的标准服务器实现合集
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) — 开源AI驱动全自主软件开发平台
+- [github/copilot-cli](https://github.com/github/copilot-cli) — GitHub官方Copilot终端AI编码agent CLI，今日重回trending
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) — 面向AI驱动敏捷开发的方法论框架
