@@ -562,3 +562,17 @@
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) — 开源AI驱动全自主软件开发平台
 - [github/copilot-cli](https://github.com/github/copilot-cli) — GitHub官方Copilot终端AI编码agent CLI，今日重回trending
 - [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) — 面向AI驱动敏捷开发的方法论框架
+
+## 2026-10-02
+- [t8y2/dbx](https://github.com/t8y2/dbx) — 轻量级跨平台数据库客户端，内置AI助手与MCP Server，支持100+数据库
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) — MCP服务器压缩AI编码agent工具输出98%并持久化会话记忆
+- [mvschwarz/openrig](https://github.com/mvschwarz/openrig) — YAML声明式编排Claude Code/Codex等多AI编码agent组成持久化团队
+- [github/gh-aw](https://github.com/github/gh-aw) — GitHub官方Agentic Workflows，用AI agent自动处理Issue/PR的CI/CD框架
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — 压缩AI编码agent输入输出降低token消耗的CLI代理
+- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) — 设备端动态编译优化的本地LLM推理引擎，声称比llama.cpp更快
+- [tile-ai/tilelang](https://github.com/tile-ai/tilelang) — 面向GPU/CPU/加速器高性能内核开发的领域专用语言
+- [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) — AI agent独立审计平台，120秒内评估agent合规性与安全风险
+- [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) — 基于递归语言模型(RLM)的自改进型编程agent框架
+- [google/skills](https://github.com/google/skills) — Google官方发布的Google产品与技术Agent Skills库
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) — 把高置信度积压任务自动转化为可审查PR的工程自动化工厂
+- [cursor/plugins](https://github.com/cursor/plugins) — Cursor官方插件规范与官方插件集合
