@@ -576,3 +576,18 @@
 - [google/skills](https://github.com/google/skills) — Google官方发布的Google产品与技术Agent Skills库
 - [superplanehq/superplane](https://github.com/superplanehq/superplane) — 把高置信度积压任务自动转化为可审查PR的工程自动化工厂
 - [cursor/plugins](https://github.com/cursor/plugins) — Cursor官方插件规范与官方插件集合
+
+## 2026-10-03
+- [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) — 开源AI SRE agent框架，自动关联日志/指标/追踪做故障根因分析
+- [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) — Git仓库密钥泄露检测工具，可接入CI/CD做提交前安全门禁
+- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) — 预索引代码知识图谱，随代码变更自动同步，供Claude Code等AI工具使用
+- [cloudflare/skills](https://github.com/cloudflare/skills) — Cloudflare官方发布的教AI agent在Cloudflare上构建的技能库
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — 为AI编码agent提供跨会话持久化上下文记忆
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 让AI编码agent思维更像"偷懒"资深工程师的prompt工程实验，今日涨星显著
+- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) — 支持自适应记忆与向量RAG的多智能体协作agent harness
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) — 内置原生AI能力的开源工作流自动化平台，今日重回trending
+- [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB) — 基于GraphBLAS、面向LLM知识图谱场景优化的图数据库
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 让AI agent读取/搜索Twitter/Reddit/YouTube/GitHub等全网信息的工具，今日trending日榜前列
+- [warpdotdev/warp](https://github.com/warpdotdev/warp) — 从终端演化而来的Agentic开发环境
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — 让AI编码agent更擅长做设计的设计语言规范
+- [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) — AI Agent技能安全扫描器，检测漏洞与恶意模式
