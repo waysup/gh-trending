@@ -591,3 +591,18 @@
 - [warpdotdev/warp](https://github.com/warpdotdev/warp) — 从终端演化而来的Agentic开发环境
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — 让AI编码agent更擅长做设计的设计语言规范
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) — AI Agent技能安全扫描器，检测漏洞与恶意模式
+
+## 2026-10-04
+- [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) — Rust编写的Git worktree管理CLI，让多个AI coding agent并行协作互不干扰
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) — 零依赖Rust二进制代理，压缩CLI输出60-90%降低AI agent的token消耗
+- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) — 基于MCP/A2A协议的AI agent统一网关，集中管理LLM/工具/agent间通信
+- [getsentry/toolkit](https://github.com/getsentry/toolkit) — Sentry官方MCP服务器，让AI coding agent直接查询错误/trace协助调试
+- [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) — Go编写的多厂商AI模型代理，统一封装为OpenAI兼容接口
+- [a2aproject/A2A](https://github.com/a2aproject/A2A) — Google发起的Agent2Agent互操作协议，解决跨框架agent协作标准化问题
+- [agno-agi/agno](https://github.com/agno-agi/agno) — Python编写的全栈AI agent平台框架，支持服务化部署与Web UI管理
+- [weave-os/router](https://github.com/weave-os/router) — Go编写的语义感知模型路由器，按请求选最优模型降低40-70%推理成本
+- [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind) — 基于Obsidian笔记的AI agent持久记忆方案，跨会话保留项目上下文
+- [Effect-TS/effect](https://github.com/Effect-TS/effect) — TypeScript函数式编程生产框架，今日trending热度上升
+- [obra/superpowers](https://github.com/obra/superpowers) — 大规模agentic技能框架与软件开发方法论
+- [p-e-w/heretic](https://github.com/p-e-w/heretic) — 自动化移除语言模型审查限制的工具
+- [tursodatabase/turso](https://github.com/tursodatabase/turso) — Rust编写的SQLite兼容数据库，现已支持Postgres协议
