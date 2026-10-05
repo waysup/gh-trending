@@ -606,3 +606,17 @@
 - [obra/superpowers](https://github.com/obra/superpowers) — 大规模agentic技能框架与软件开发方法论
 - [p-e-w/heretic](https://github.com/p-e-w/heretic) — 自动化移除语言模型审查限制的工具
 - [tursodatabase/turso](https://github.com/tursodatabase/turso) — Rust编写的SQLite兼容数据库，现已支持Postgres协议
+
+## 2026-10-05
+- [getsentry/sentry](https://github.com/getsentry/sentry) — 开发者友好的错误追踪与性能监控平台，今日主仓库重回trending
+- [google/gvisor](https://github.com/google/gvisor) — Google出品的容器应用内核，提供更强的容器安全隔离
+- [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) — 可编程的异构LLM混合路由系统，优化推理成本与延迟
+- [github/github-mcp-server](https://github.com/github/github-mcp-server) — GitHub官方MCP服务器，让AI agent直接调用GitHub能力
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 压缩AI编码agent工具输出并持久化会话记忆的MCP服务器
+- [antirez/ds4](https://github.com/antirez/ds4) — Redis作者推出的DeepSeek本地推理引擎，支持Metal/CUDA/ROCm
+- [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os) — 基于Cloudflare Workers构建的AI agent工作空间平台
+- [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) — 多角色协作的AI agency自动化系统
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 知名开发者整理的AI编码agent生产级技能库
+- [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) — 根据本地硬件自动匹配可运行LLM模型的工具
+- [1N3/Sn1per](https://github.com/1N3/Sn1per) — 自动化渗透测试与攻击面管理平台，今日重回trending
+- [tailscale/tailcat](https://github.com/tailscale/tailcat) — 基于Tailscale数据面、无需控制面的netcat替代工具
