@@ -620,3 +620,17 @@
 - [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) — 根据本地硬件自动匹配可运行LLM模型的工具
 - [1N3/Sn1per](https://github.com/1N3/Sn1per) — 自动化渗透测试与攻击面管理平台，今日重回trending
 - [tailscale/tailcat](https://github.com/tailscale/tailcat) — 基于Tailscale数据面、无需控制面的netcat替代工具
+
+## 2026-10-06
+- [VictorTaelin/OptMem](https://github.com/VictorTaelin/OptMem) — 仅用426 token prompt实现AI agent跨会话永久记忆，即插即用
+- [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) — AI提示词优化工具，自动改写prompt提升LLM输出质量
+- [skyhook-io/radar](https://github.com/skyhook-io/radar) — 单二进制K8s可观测UI，内置MCP server支持AI agent集群诊断
+- [nyldn/claude-octopus](https://github.com/nyldn/claude-octopus) — 让多个AI模型同时跑同一任务并自动比对分歧
+- [caddyserver/caddy](https://github.com/caddyserver/caddy) — 自动HTTPS的现代化多协议Web服务器，今日重回trending
+- [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — NVIDIA支持的数据中心级分布式LLM推理服务框架
+- [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB) — 基于GraphBLAS的图数据库，面向LLM知识图谱/GraphRAG场景
+- [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) — 聚合34家免费LLM提供商的统一调用API
+- [kodekloudhub/certified-kubernetes-administrator-course](https://github.com/kodekloudhub/certified-kubernetes-administrator-course) — CKA认证课程资源仓库
+- [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) — 开源CapCut替代的视频剪辑工具
+- [ollama/ollama](https://github.com/ollama/ollama) — 本地运行大模型工具，持续新增模型支持
+- [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) — 生产级Agentic RAG课程项目
