@@ -1,5 +1,20 @@
 # 推荐日志
 
+## 2026-10-08
+- [uber/ADR](https://github.com/uber/ADR) — Uber生产环境在用的企业级AI Agent安全检测与响应系统，覆盖Cursor/Claude Code/Codex等员工侧agent
+- [grafana/gcx](https://github.com/grafana/gcx) — Grafana官方CLI，专为AI agent优化，可直接查询PromQL/告警/SLO并GitOps管理仪表板
+- [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) — 跨50+编码工具统一管理AI agent技能库的桌面应用，支持中心库+多设备同步
+- [ys-ll/uniterm](https://github.com/ys-ll/uniterm) — 集成SSH/数据库/K8s等30+协议并内置AI agent自动执行命令的一体化终端
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — Cloudflare多阶段AI安全审计Agent Skill，发现结果经独立agent验证可机器校验
+- [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX) — 百度攻防赛冠军项目，双图架构+事件驱动规划器的AI自主渗透测试系统
+- [getprobo/probo](https://github.com/getprobo/probo) — 自托管开源GRC合规平台，内置270+工具的MCP API支持AI agent读写风险/审计数据
+- [xerj-org/xerj](https://github.com/xerj-org/xerj) — Rust编写的本地代码/文档搜索引擎，兼容ES API并提供MCP让agent精准检索省token
+- [storytold/artcraft](https://github.com/storytold/artcraft) — 面向艺术家的"AI图像/视频创作IDE"，支持2D/3D场景搭建后再生成
+- [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) — 类Terraform的生产本体/配置变更工具，提供语义级blast-radius报告与可回滚
+- [EpicGames/raddebugger](https://github.com/EpicGames/raddebugger) — Epic Games推出的原生多进程图形化调试器与高性能链接器
+- [superdesigndev/treg](https://github.com/superdesigndev/treg) — 面向AI agent的"OpenRouter"，统一网关代理第三方工具API并隔离密钥
+- [reconurge/flowsint](https://github.com/reconurge/flowsint) — 面向安全分析师的图形化OSINT调查平台，自动化实体关系富化
+
 ## 2026-09-10
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — AI驱动的代码审查CLI工具，可集成CI流水线做PR自动审查
 - [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect) — 把本地AI coding agent桥接到飞书/Slack/Telegram等IM平台
