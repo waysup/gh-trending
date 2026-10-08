@@ -649,3 +649,18 @@
 - [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) — 开源CapCut替代的视频剪辑工具
 - [ollama/ollama](https://github.com/ollama/ollama) — 本地运行大模型工具，持续新增模型支持
 - [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) — 生产级Agentic RAG课程项目
+
+## 2026-10-07
+- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) — 一体化容器/K8s/IaC安全扫描器，可接入CI做漏洞/密钥/配置门禁
+- [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) — Git仓库密钥泄露检测工具，支持800+密钥模式与历史commit扫描
+- [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) — 让Claude Code等AI编码agent按需求生成n8n自动化工作流的技能包
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 官方Chrome DevTools MCP服务器，让AI agent自主调试网络/性能问题
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — 为Claude Code加装跨会话持久化上下文记忆层
+- [morluto/rea](https://github.com/morluto/rea) — 用AI agent做App行为到二进制的逆向工程，今日涨星近3000
+- [tester-army/e2e](https://github.com/tester-army/e2e) — 新一代Web/移动端E2E测试框架，今日涨星超1700
+- [p-e-w/heretic](https://github.com/p-e-w/heretic) — 自动化移除开源语言模型内容审查限制的工具
+- [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — Anthropic官方面向知识工作者的Claude插件合集
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) — 零依赖Rust CLI代理，压缩开发命令输出降低LLM token消耗60-90%
+- [go-gitea/gitea](https://github.com/go-gitea/gitea) — 自托管一体化Git/代码评审/CI/CD开发协作平台，今日重回trending
+- [kubescape/kubescape](https://github.com/kubescape/kubescape) — CNCF孵化的Kubernetes安全检测平台，覆盖IDE到CI/CD到集群运行时
+- [rui314/mold](https://github.com/rui314/mold) — 现代化高性能Rust链接器，大幅提升大型项目编译链接速度
