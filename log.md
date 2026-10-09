@@ -664,3 +664,17 @@
 - [go-gitea/gitea](https://github.com/go-gitea/gitea) — 自托管一体化Git/代码评审/CI/CD开发协作平台，今日重回trending
 - [kubescape/kubescape](https://github.com/kubescape/kubescape) — CNCF孵化的Kubernetes安全检测平台，覆盖IDE到CI/CD到集群运行时
 - [rui314/mold](https://github.com/rui314/mold) — 现代化高性能Rust链接器，大幅提升大型项目编译链接速度
+
+## 2026-10-09
+- [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) — 开源AI SRE agent框架，连接日志/指标/追踪等60+工具自动排查生产故障并给出证据
+- [stacklok/toolhive](https://github.com/stacklok/toolhive) — 企业级MCP服务器运行与管理平台，容器隔离+统一审计+SSO+K8s Operator
+- [docker/docker-agent](https://github.com/docker/docker-agent) — Docker官方AI agent构建与运行时，YAML声明式定义多智能体协作并可打包发布到OCI镜像仓库
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) — 本地浏览器审阅AI编码agent的计划与代码diff，批注后一键反馈回agent会话
+- [openai/codex-security](https://github.com/openai/codex-security) — OpenAI安全漏洞查找/验证/修复CLI与TS SDK，可接入GitHub Actions做定期安全扫描
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 面向Claude Code等AI编码agent的品牌化图表生成Skill，42种图表类型输出自包含HTML+SVG
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — Vercel出品的原生Rust浏览器自动化CLI，内置MCP server并针对AI agent优化token消耗
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 知名开发者整理的面向真实工程场景的AI agent技能集合，今日trending日榜前列
+- [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) — 简洁高效的终端git命令UI工具
+- [kai-scheduler/KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler) — CNCF孵化的K8s原生大规模AI工作负载GPU调度器，支持Gang Scheduling与公平调度
+- [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) — Rust编写的跨AI编码agent长期记忆工具，Markdown+SQLite本地存储便于跨工具交接任务
+- [tailscale/tailscale](https://github.com/tailscale/tailscale) — 基于WireGuard的简单安全组网工具
