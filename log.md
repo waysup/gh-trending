@@ -678,3 +678,17 @@
 - [kai-scheduler/KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler) — CNCF孵化的K8s原生大规模AI工作负载GPU调度器，支持Gang Scheduling与公平调度
 - [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) — Rust编写的跨AI编码agent长期记忆工具，Markdown+SQLite本地存储便于跨工具交接任务
 - [tailscale/tailscale](https://github.com/tailscale/tailscale) — 基于WireGuard的简单安全组网工具
+
+## 2026-10-10
+- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) — 在内容送入LLM前压缩工具输出/日志/文件/RAG分块的库+Agent+MCP server，专门降低AI工具链的token消耗
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 阿里规模验证的代码审查工具，确定性规则引擎+LLM Agent混合架构，支持逐行评论与多语言规则集
+- [Tencent/WeKnora](https://github.com/Tencent/WeKnora) — 腾讯开源LLM知识平台，把文档转化为RAG、自主推理Agent与自维护Wiki
+- [jdx/mise](https://github.com/jdx/mise) — 统一管理开发工具版本/环境变量/任务运行的CLI，整合asdf+direnv+make能力
+- [morluto/rea](https://github.com/morluto/rea) — 用AI agent做端到端逆向工程（应用行为到原生二进制），今日新增star近1.5万
+- [infiniflow/ragflow](https://github.com/infiniflow/ragflow) — 开源RAG引擎，结合深度文档理解与Agent能力为LLM提供上下文层
+- [BerriAI/litellm](https://github.com/BerriAI/litellm) — 统一调用100+ LLM API的AI网关，核心用Rust重写提升性能
+- [hashicorp/vault](https://github.com/hashicorp/vault) — 密钥管理/加密即服务/特权访问管理工具，罕见重回trending
+- [google/oss-fuzz](https://github.com/google/oss-fuzz) — Google维护的开源项目持续模糊测试基础设施
+- [openai/codex](https://github.com/openai/codex) — OpenAI官方推出的终端轻量级编程智能体
+- [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate) — 单一对话入口背后由一组agent协作交付任务，封装多agent编排复杂度
+- [microsoft/mxc](https://github.com/microsoft/mxc) — 微软推出的基于策略的分层隔离与遏制系统，Rust编写
