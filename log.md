@@ -1,5 +1,18 @@
 # 推荐日志
 
+## 2026-10-11
+- [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) — Claude Code多agent团队编排插件，plan/execute/verify流水线+tmux多CLI worker协作
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 面向17+编码agent平台的MCP上下文优化工具，沙箱执行工具输出并做跨会话记忆持久化
+- [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — Anthropic官方Claude Cowork知识工作插件集，含销售/财务/产品/数据等11个岗位插件模板
+- [higress-group/higress](https://github.com/higress-group/higress) — 阿里系CNCF云原生AI网关，基于Istio/Envoy+Wasm插件，统一LLM/MCP流量鉴权限流与可观测
+- [casdoor/casdoor](https://github.com/casdoor/casdoor) — Go+Beego编写的开源IAM/SSO平台，含MCP网关与A2A支持，主打"agent-first"身份管理
+- [QuantumNous/new-api](https://github.com/QuantumNous/new-api) — 统一转换LLM API为OpenAI/Claude/Gemini格式的AI模型网关
+- [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) — Datawhale出品的中文AI agent从零构建教程
+- [sgl-project/sglang](https://github.com/sgl-project/sglang) — 高性能大语言/多模态模型推理服务框架
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) — 本地优先开源语音克隆/配音/转录工具，号称ElevenLabs本地替代品，今日涨星显著
+- [larksuite/cli](https://github.com/larksuite/cli) — 飞书/Lark官方CLI，Go编写，为人类与AI agent提供20+结构化Skills操作飞书全家桶
+- [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) — 纯Shell零依赖实现的ACME证书自动化申请续签工具，今日重回trending
+
 ## 2026-10-08
 - [uber/ADR](https://github.com/uber/ADR) — Uber生产环境在用的企业级AI Agent安全检测与响应系统，覆盖Cursor/Claude Code/Codex等员工侧agent
 - [grafana/gcx](https://github.com/grafana/gcx) — Grafana官方CLI，专为AI agent优化，可直接查询PromQL/告警/SLO并GitOps管理仪表板
