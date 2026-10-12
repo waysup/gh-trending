@@ -705,3 +705,16 @@
 - [openai/codex](https://github.com/openai/codex) — OpenAI官方推出的终端轻量级编程智能体
 - [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate) — 单一对话入口背后由一组agent协作交付任务，封装多agent编排复杂度
 - [microsoft/mxc](https://github.com/microsoft/mxc) — 微软推出的基于策略的分层隔离与遏制系统，Rust编写
+
+## 2026-10-12
+- [repowise-dev/repowise](https://github.com/repowise-dev/repowise) — 本地代码库智能工具，通过MCP为AI agent提供调用图/健康评分/文档生成/死代码检测
+- [Project-HAMi/HAMi](https://github.com/Project-HAMi/HAMi) — CNCF孵化的Kubernetes异构GPU虚拟化调度项目，支持显存/算力切分与多租户资源隔离
+- [0xJacky/nginx-ui](https://github.com/0xJacky/nginx-ui) — Nginx开源Web管理界面，支持配置校验热重载、证书自动续期、多节点集群管理
+- [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) — 腾讯云开源AI agent沙箱服务，基于RustVMM/KVM硬件级隔离，冷启动低于60ms并兼容E2B SDK
+- [lyogavin/airllm](https://github.com/lyogavin/airllm) — 用单块约4GB显存GPU运行70B大模型推理的优化方案
+- [langgenius/dify](https://github.com/langgenius/dify) — 集智能体工作流、RAG管道与多模型支持于一体的协作平台
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) — 可在任意操作系统上执行实际任务的通用AI agent
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) — Rust编写的跨平台桌面工具，一键切换Claude Code/Codex等AI编程工具配置
+- [0xNyk/council-of-high-intelligence](https://github.com/0xNyk/council-of-high-intelligence) — 多AI编程CLI协同决策工具，针对复杂决策同时征询多个AI视角并比对分歧
+- [denoland/celld](https://github.com/denoland/celld) — 自托管、分布式的Durable Objects实现
+- [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) — 阿波罗11号登月舱与指令舱制导计算机的原始源代码
