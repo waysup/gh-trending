@@ -1,5 +1,18 @@
 # 推荐日志
 
+## 2026-10-13
+- [kejilion/sh](https://github.com/kejilion/sh) — 一体化Linux服务器管理Bash脚本工具箱，涵盖系统监控/Docker/建站/备份迁移
+- [google/skills](https://github.com/google/skills) — Google官方Agent Skills合集，覆盖GKE/Cloud Monitoring等云运维最佳实践
+- [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind) — 基于Obsidian的AI agent持久记忆模板，可自动沉淀工作记录生成绩效证据
+- [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) — CNCF分布式追踪平台，今日重回trending
+- [morluto/rea](https://github.com/morluto/rea) — 用AI agent做应用行为到二进制的逆向工程，今日新增4.5万星
+- [1jehuang/jcode](https://github.com/1jehuang/jcode) — Rust编写的高性能编程agent框架，支持多agent协作与语义记忆
+- [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) — 面向AI编码agent的上下文压缩代理，节省token扩展超长会话
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 知名开发者整理的AI agent技能合集，今日涨星超1800
+- [microsoft/BitNet](https://github.com/microsoft/BitNet) — 微软1-bit大语言模型官方推理框架
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) — 可用于生产的全栈容器化邮件服务器
+- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — 浏览器端间谍卫星模拟器，基于真实开源空间数据
+
 ## 2026-10-11
 - [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) — Claude Code多agent团队编排插件，plan/execute/verify流水线+tmux多CLI worker协作
 - [mksglu/context-mode](https://github.com/mksglu/context-mode) — 面向17+编码agent平台的MCP上下文优化工具，沙箱执行工具输出并做跨会话记忆持久化
