@@ -1,5 +1,20 @@
 # 推荐日志
 
+## 2026-10-14
+- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — AI把文档/主题一键转成带图表动画的原生PPT
+- [maximhq/bifrost](https://github.com/maximhq/bifrost) — 高性能AI网关，统一OpenAI兼容接口+故障转移+语义缓存
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) — AI编码agent上下文窗口优化，沙箱执行+跨会话记忆
+- [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) — Apify官方MCP服务器，让AI agent调用现成爬虫抓取网页数据
+- [lyogavin/airllm](https://github.com/lyogavin/airllm) — 单张4GB显卡跑超大模型推理的分层加载方案
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) — 本地优先开源语音克隆/配音/转录工具，ElevenLabs替代品
+- [ruvnet/RuView](https://github.com/ruvnet/RuView) — 用普通WiFi信号做无摄像头的生命体征监测与空间感知
+- [raphaelmansuy/edgequake](https://github.com/raphaelmansuy/edgequake) — 受LightRAG启发的高性能GraphRAG知识图谱检索生成系统
+- [hashicorp/terraform](https://github.com/hashicorp/terraform) — IaC标杆工具，今日罕见重回trending
+- [storytold/artcraft](https://github.com/storytold/artcraft) — 面向艺术家/设计师/影视人的创作引擎
+- [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) — 把Claude Code改造成49个AI agent+72个工作流技能的游戏开发工作室
+- [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) — 多AI agent蜂群协作完成侦察/利用/报告的自动化渗透测试
+- [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB) — 企业级AI agent构建平台
+
 ## 2026-10-13
 - [kejilion/sh](https://github.com/kejilion/sh) — 一体化Linux服务器管理Bash脚本工具箱，涵盖系统监控/Docker/建站/备份迁移
 - [google/skills](https://github.com/google/skills) — Google官方Agent Skills合集，覆盖GKE/Cloud Monitoring等云运维最佳实践
