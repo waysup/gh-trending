@@ -1,5 +1,19 @@
 # 推荐日志
 
+## 2026-10-15
+- [keploy/keploy](https://github.com/keploy/keploy) — 基于eBPF录制真实流量自动生成API/集成/E2E测试与mock的测试平台
+- [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) — 轻量级Web AI防火墙，用挑战机制拦截AI爬虫/scraper保护后端资源
+- [t8y2/dbx](https://github.com/t8y2/dbx) — Tauri+Rust编写的轻量跨平台数据库客户端，支持100+数据源并内置AI SQL助手与MCP server
+- [stablyai/orca](https://github.com/stablyai/orca) — 桌面+移动端AI编码agent编排工具，支持多agent并行worktree协作与远程SSH运行
+- [razorpay/slashdocs](https://github.com/razorpay/slashdocs) — 自托管服务器，供AI agent发布可审阅的HTML文档供人复核
+- [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) — Go编写的自主AI渗透测试agent系统
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — 把任意软件通过命令行接口包装成AI agent可调用的工具
+- [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) — 独立审计AI agent是否按预期执行任务的工具
+- [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) — OpenTelemetry Collector的社区贡献组件库，可观测性数据采集生态持续更新
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) — Anthropic官方维护的Claude Code插件目录
+- [MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) — 结构化的90天DevOps学习路线图
+- [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) — AWS官方维护的MCP服务器/技能/插件集合，面向AI agent操作AWS资源
+
 ## 2026-10-14
 - [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — AI把文档/主题一键转成带图表动画的原生PPT
 - [maximhq/bifrost](https://github.com/maximhq/bifrost) — 高性能AI网关，统一OpenAI兼容接口+故障转移+语义缓存
