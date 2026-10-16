@@ -1,5 +1,19 @@
 # 推荐日志
 
+## 2026-10-16
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — Go编写的编程agent终端输出压缩技能与代理，降低约65%的token消耗
+- [trailofbits/skills](https://github.com/trailofbits/skills) — Trail of Bits出品的Claude Code安全研究与审计技能集
+- [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) — Go编写的多厂商AI模型代理，统一封装为OpenAI兼容接口，今日热度再上升
+- [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) — Git仓库密钥泄露检测工具，今日重回trending
+- [morluto/rea](https://github.com/morluto/rea) — 用AI agent做App行为到二进制的逆向工程，单日暴涨3.2万星
+- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — 根据主题关键词一键生成短视频的AI工具
+- [xerj-org/xerj](https://github.com/xerj-org/xerj) — 面向AI agent的搜索引擎，自动索引代码/文档/日志并兼容Elasticsearch
+- [temporalio/temporal](https://github.com/temporalio/temporal) — 持久化工作流编排服务，用于构建可靠分布式业务流程
+- [1jehuang/jcode](https://github.com/1jehuang/jcode) — Rust编写的高性能编程agent运行时/harness
+- [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) — 分布式实时文档-图数据库
+- [grafana/grafana](https://github.com/grafana/grafana) — 老牌可观测性与数据可视化平台，今日重回trending
+- [Automattic/harper](https://github.com/Automattic/harper) — 离线隐私优先的语法检查工具
+
 ## 2026-10-15
 - [keploy/keploy](https://github.com/keploy/keploy) — 基于eBPF录制真实流量自动生成API/集成/E2E测试与mock的测试平台
 - [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) — 轻量级Web AI防火墙，用挑战机制拦截AI爬虫/scraper保护后端资源
