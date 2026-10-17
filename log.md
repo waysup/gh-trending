@@ -1,5 +1,19 @@
 # 推荐日志
 
+## 2026-10-17
+- [skyhook-io/radar](https://github.com/skyhook-io/radar) — 单二进制K8s可观测UI，内置MCP server支持AI agent做集群诊断
+- [bytebase/bytebase](https://github.com/bytebase/bytebase) — 面向人和agent的数据库治理平台，管控变更审核与权限
+- [tbphp/gpt-load](https://github.com/tbphp/gpt-load) — 自托管AI网关，支持多渠道多凭据、调度容错与用量日志
+- [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) — 让AI编码agent按需求生成n8n自动化工作流的技能包，今日再度上榜
+- [CISOfy/lynis](https://github.com/CISOfy/lynis) — 面向Linux/macOS/类UNIX系统的安全审计工具，支持合规检查与系统加固
+- [cilium/cilium](https://github.com/cilium/cilium) — 基于eBPF的网络、安全与可观测性方案，CNCF重要项目
+- [zeromicro/go-zero](https://github.com/zeromicro/go-zero) — 云原生Go微服务框架，附带提效CLI工具
+- [jasonxu114514/opencode2api](https://github.com/jasonxu114514/opencode2api) — Go编写的API代理，兼容OpenAI与Anthropic接口，支持密钥池/路由/WebUI
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) — 本地化开源语音克隆与配音工具，ElevenLabs替代品，今日再涨
+- [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) — 可自托管的开源远程桌面应用，TeamViewer替代方案
+- [apache/maka](https://github.com/apache/maka) — Apache孵化的高性能agent工作区，完整记录所有操作
+- [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) — 面向AI编码agent的持久化记忆系统，基于SQLite+FTS5，提供MCP与CLI/TUI
+
 ## 2026-10-16
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — Go编写的编程agent终端输出压缩技能与代理，降低约65%的token消耗
 - [trailofbits/skills](https://github.com/trailofbits/skills) — Trail of Bits出品的Claude Code安全研究与审计技能集
