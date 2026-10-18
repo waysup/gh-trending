@@ -243,6 +243,21 @@
 同样地，每次运行结束发给用户的最终消息里，提到的每个项目名也必须写成 Markdown 可点击链接 `[owner/repo](https://github.com/owner/repo)`，不要出现纯文本项目名（2026-09-04 用户已反馈过这一点，此为长期要求，之后不要再问）。
 -->
 
+## 2026-10-18
+- [pydantic/monty](https://github.com/pydantic/monty) — Pydantic团队出品的安全沙箱，专门隔离执行AI生成的Python代码
+- [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) — K8s官方SIG推出的AI agent隔离沙箱工作负载管理方案
+- [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) — AWS官方AI-DLC自适应工作流规则，约束AI编码agent遵循研发流程
+- [google/ax](https://github.com/google/ax) — Google开源的K8s智能体编排运行时，用Task/Workspace/Gateway/Model四原语管理agent工作负载
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) — 轻量级规范驱动开发(SDD)框架，让AI编码助手写代码前先对齐规范
+- [OpenBMB/PilotDeck](https://github.com/OpenBMB/PilotDeck) — 面壁智能出品的任务驱动型AI agent生产力平台
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 面向编码agent的性能优化与harness系统
+- [gastownhall/beads](https://github.com/gastownhall/beads) — 给编码agent做跨会话记忆升级的工具
+- [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — 基于本地会话历史、不依赖LLM构建的编码agent记忆方案
+- [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) — 高速LLM推理引擎
+- [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — NVIDIA支持的数据中心级分布式LLM推理服务框架
+- [thesysdev/openui](https://github.com/thesysdev/openui) — 面向AI agent动态生成界面的"生成式UI"开放标准
+- [jdx/mise](https://github.com/jdx/mise) — Rust编写的开发环境/工具版本/任务管理器
+
 ## 2026-09-24
 - [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) — Grafana官方MCP服务器，让AI agent直接查询告警/指标/日志辅助故障排查
 - [DaoCloud/public-image-mirror](https://github.com/DaoCloud/public-image-mirror) — 国内容器镜像加速服务，解决CI/CD与K8s拉取Docker Hub等镜像慢/失败问题
