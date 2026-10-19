@@ -1,5 +1,20 @@
 # 推荐日志
 
+## 2026-10-19
+- [VersusControl/versus-incident](https://github.com/VersusControl/versus-incident) — 自托管AI SRE agent，自动学习日志模式发现异常并统一告警/值班流程
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) — Anthropic官方维护的Claude Code插件市场目录
+- [mozilla-ai/otari](https://github.com/mozilla-ai/otari) — Mozilla开源的自部署OpenAI兼容LLM网关，支持虚拟密钥/预算/用量追踪
+- [xerj-org/xerj](https://github.com/xerj-org/xerj) — Rust编写的AI智能体本地搜索引擎，兼容Elasticsearch API，可替代grep降低token消耗
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) — 把代码库/文档/SQL schema/配置转为可查询知识图谱的Claude Code技能
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) — 开源TypeScript编程智能体
+- [stablyai/orca](https://github.com/stablyai/orca) — 管理一批编程智能体(Claude Code等)的桌面/移动/远程平台
+- [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) — Rust编写的跨AI编程CLI长期记忆与上下文交接工具
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — 让任意软件变成可被智能体调用的CLI接口
+- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) — 支持多智能体集群协作与记忆/RAG的TypeScript智能体框架
+- [github/github-mcp-server](https://github.com/github/github-mcp-server) — GitHub官方MCP服务器，让AI agent直接调用GitHub能力，今日重回trending
+- [earendil-works/pi](https://github.com/earendil-works/pi) — 统一LLM API+智能体循环+TUI+编程CLI的智能体工具包
+- [dolthub/dolt](https://github.com/dolthub/dolt) — 具备Git式版本控制的数据库
+
 ## 2026-10-17
 - [skyhook-io/radar](https://github.com/skyhook-io/radar) — 单二进制K8s可观测UI，内置MCP server支持AI agent做集群诊断
 - [bytebase/bytebase](https://github.com/bytebase/bytebase) — 面向人和agent的数据库治理平台，管控变更审核与权限
