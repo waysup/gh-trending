@@ -258,6 +258,18 @@
 同样地，每次运行结束发给用户的最终消息里，提到的每个项目名也必须写成 Markdown 可点击链接 `[owner/repo](https://github.com/owner/repo)`，不要出现纯文本项目名（2026-09-04 用户已反馈过这一点，此为长期要求，之后不要再问）。
 -->
 
+## 2026-10-20
+- [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) — 官方Claude Code GitHub Action，可接入CI做PR自动问答/审查/修复
+- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) — 本地压缩层，在日志/工具输出/RAG内容送入LLM前先降token，支持CLI/代理/库多种接入方式
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) — 把高置信度backlog任务自动转化为可审查PR的工程自动化平台
+- [leepokai/Codync](https://github.com/leepokai/Codync) — 把本机运行的Claude Code/Codex等编码agent变成可在手机/群聊里对话的机器人
+- [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) — 基于Claude Code的AI求职全流程框架，今日trending总榜第一
+- [usestrix/strix](https://github.com/usestrix/strix) — 开源AI自主渗透测试工具，自动发现并修复应用漏洞
+- [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) — Anthropic官方Claude API应用起步模板合集
+- [cursor/plugins](https://github.com/cursor/plugins) — Cursor官方插件规范与官方插件集合
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — 帮助AI编码agent产出更专业设计效果的设计语言规范
+- [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) — 面向金融市场语言的基础模型
+
 ## 2026-10-18
 - [pydantic/monty](https://github.com/pydantic/monty) — Pydantic团队出品的安全沙箱，专门隔离执行AI生成的Python代码
 - [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) — K8s官方SIG推出的AI agent隔离沙箱工作负载管理方案
