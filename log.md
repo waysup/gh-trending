@@ -830,3 +830,18 @@
 - [0xNyk/council-of-high-intelligence](https://github.com/0xNyk/council-of-high-intelligence) — 多AI编程CLI协同决策工具，针对复杂决策同时征询多个AI视角并比对分歧
 - [denoland/celld](https://github.com/denoland/celld) — 自托管、分布式的Durable Objects实现
 - [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) — 阿波罗11号登月舱与指令舱制导计算机的原始源代码
+
+## 2026-10-21
+- [netdata/netdata](https://github.com/netdata/netdata) — 零配置实时基础设施监控平台，边缘节点无监督ML做异常检测与指标关联分析
+- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) — 库/代理/MCP三形态的上下文压缩层，给AI coding agent和日志/RAG管道瘦身省token
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — Cloudflare开源的多阶段AI安全审计Skill，发现与复核agent分离确保机器可读报告可信
+- [xerj-org/xerj](https://github.com/xerj-org/xerj) — Rust单二进制本地搜索引擎+MCP Server，BM25/向量/混合检索给AI agent做检索增强
+- [kenn-io/agentsview](https://github.com/kenn-io/agentsview) — 本地优先的AI coding agent会话分析仪表盘，统计团队token/成本与排障模式
+- [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) — 基于Claude Code搭建的本地AI求职助手，今日涨星近3900
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) — 开源终端编程agent，定位Claude Code/Copilot CLI的开源替代
+- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) — 节点图式扩散模型可视化工作流GUI，图像/视频生成事实标准工具
+- [stablyai/orca](https://github.com/stablyai/orca) — 管理多个AI agent"舰队"的统一调度平台，支持桌面/移动/远程
+- [google/artemis](https://github.com/google/artemis) — 把自然语言指令转成Android自动化操作，配合AI编程助手使用
+- [mudler/LocalAI](https://github.com/mudler/LocalAI) — Go编写的本地多模型推理引擎，兼容OpenAI API且无需GPU即可运行
+- [vllm-project/vllm](https://github.com/vllm-project/vllm) — 高吞吐内存高效的LLM推理服务引擎，生产级大模型部署主流选择
+- [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) — 面向金融市场时序数据的基础模型，垂直领域专用预训练范式
