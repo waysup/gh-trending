@@ -845,3 +845,18 @@
 - [mudler/LocalAI](https://github.com/mudler/LocalAI) — Go编写的本地多模型推理引擎，兼容OpenAI API且无需GPU即可运行
 - [vllm-project/vllm](https://github.com/vllm-project/vllm) — 高吞吐内存高效的LLM推理服务引擎，生产级大模型部署主流选择
 - [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) — 面向金融市场时序数据的基础模型，垂直领域专用预训练范式
+
+## 2026-10-23
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 阿里开源AI代码审查CLI，确定性规则引擎+LLM子agent混合架构，支持多CI/CD接入
+- [grafana/alloy](https://github.com/grafana/alloy) — Grafana出品的OpenTelemetry Collector发行版，内置Prometheus管道统一采集指标/日志/追踪
+- [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) — Rust编写的Git worktree管理CLI，专为并行跑多个AI coding agent设计
+- [Dokploy/dokploy](https://github.com/Dokploy/dokploy) — 开源自托管PaaS平台，对标Vercel/Netlify/Heroku，支持Docker Compose多应用部署
+- [BerriAI/litellm](https://github.com/BerriAI/litellm) — 统一调用100+ LLM API的AI网关，支持成本追踪/负载均衡/虚拟key管理
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) — 把代码库/文档/schema转成可查询知识图谱，供AI coding agent按需查询降低token消耗
+- [obra/superpowers](https://github.com/obra/superpowers) — 跨多种AI编程agent的技能框架与开发方法论，强制TDD/YAGNI等工程实践
+- [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) — 跨工具AI agent记忆层，归一化会话历史让经验可在不同agent间复用
+- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) — 面向AI agent和MCP server的下一代Agentic代理，整合LLM/MCP/A2A三种网关
+- [trycua/cua](https://github.com/trycua/cua) — 让AI agent操作真实电脑的工具链，跨平台驱动+沙箱+训练评测基准
+- [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — Anthropic官方面向销售/法务/财务/数据等职能的Claude Cowork插件合集
+- [github/copilot-cli](https://github.com/github/copilot-cli) — GitHub官方推出的终端编程agent CLI
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 面向AI agent的网页数据抓取与结构化提取基础设施
