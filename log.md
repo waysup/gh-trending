@@ -1,5 +1,19 @@
 # 推荐日志
 
+## 2026-10-24
+- [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) — LLM提示词/agent/RAG测试与红队扫描CLI工具，可集成CI做自动化质量门禁
+- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) — 把技术书籍/内部文档一键转换为Claude Code技能，省token复用知识
+- [github/gh-stack](https://github.com/github/gh-stack) — GitHub官方CLI扩展，自动化管理堆叠式(stacked)PR工作流
+- [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) — NVIDIA推出的自主AI agent安全沙箱运行时，策略化限制文件/网络/凭据访问
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — Cloudflare多阶段AI安全审计Skill，今日爆发式再上榜(单日+2716星)
+- [multica-ai/multica](https://github.com/multica-ai/multica) — 自托管开源平台，让人类与AI agent协同工作
+- [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) — 多智能体LLM金融交易决策框架
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — 提升AI编码harness设计能力的设计语言规范
+- [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — NVIDIA出品的数据中心级分布式LLM推理服务框架
+- [chaitin/SafeLine](https://github.com/chaitin/SafeLine) — 自托管Web应用防火墙(WAF)/反向代理
+- [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) — 无需tokenizer的多语言语音合成与声音克隆模型
+- [QuantumNous/new-api](https://github.com/QuantumNous/new-api) — 统一聚合分发多种AI模型API的网关枢纽
+
 ## 2026-10-19
 - [VersusControl/versus-incident](https://github.com/VersusControl/versus-incident) — 自托管AI SRE agent，自动学习日志模式发现异常并统一告警/值班流程
 - [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) — Anthropic官方维护的Claude Code插件市场目录
