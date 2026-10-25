@@ -1,5 +1,19 @@
 # 推荐日志
 
+## 2026-10-25
+- [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) — Anthropic官方OS级无容器沙箱，限制文件/网络访问，用于安全运行AI agent和不受信代码
+- [langfuse/langfuse](https://github.com/langfuse/langfuse) — 开源LLM应用可观测性平台，支持tracing/prompt管理/评估，可自托管
+- [henrygd/beszel](https://github.com/henrygd/beszel) — Go编写的轻量自托管服务器+Docker容器监控平台，含告警与历史指标
+- [github/gh-aw](https://github.com/github/gh-aw) — GitHub官方CLI扩展，用Markdown定义AI agent自动化工作流并编译为GitHub Actions
+- [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios) — Go编写的终端多路复用器，专为监管多个AI编码agent会话设计，统一收件箱处理审批/报错
+- [bendlang/bend](https://github.com/bendlang/bend) — 基于证明验证的新语言Bend 2，设计目标是阻止AI编码错误
+- [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) — 跨50+编码工具同步管理AI agent skill的桌面应用
+- [apache/iggy](https://github.com/apache/iggy) — Rust编写的高性能消息流处理平台
+- [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) — 把Claude Code改造成多agent协作的游戏开发工作室
+- [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) — 聚合多家免费LLM提供商的统一网关，支持故障转移
+- [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) — 经典YAML驱动漏洞扫描器，今日重回trending
+- [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) — 具备学习能力的AI agent记忆系统
+
 ## 2026-10-24
 - [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) — LLM提示词/agent/RAG测试与红队扫描CLI工具，可集成CI做自动化质量门禁
 - [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) — 把技术书籍/内部文档一键转换为Claude Code技能，省token复用知识
