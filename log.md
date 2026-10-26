@@ -1,5 +1,20 @@
 # 推荐日志
 
+## 2026-10-26
+- [experientiallabs/experiential](https://github.com/experientiallabs/experiential) — 低加价多模型LLM网关，分析调用流量给出成本优化与模型推荐
+- [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap) — 本地LLM模型热切换代理，按需加载卸载节省显存资源
+- [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) — AWS官方MCP server/skills合集，让AI agent直接操作AWS服务做基础设施自动化
+- [kdlbs/kandev](https://github.com/kdlbs/kandev) — AI看板式开发环境，编排多agent自动审查代码变更并开PR
+- [dagger/dagger](https://github.com/dagger/dagger) — 跨本地/CI/云的统一构建测试发布自动化引擎
+- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) — Google官方终端AI编程agent，对标Claude Code/Codex CLI
+- [charmbracelet/crush](https://github.com/charmbracelet/crush) — 终端工具团队Charm出品的agentic编程工具
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) — 本地大模型训练/微调加速框架与本地UI
+- [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) — 基于Claude Skills框架打包的攻击性安全测试技能库
+- [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) — 极致轻量agent运行框架，号称10美元VPS跑500个agent
+- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) — 用React代码方式编写渲染视频的框架
+- [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) — AI原生矢量设计工具，prompt驱动画布生成可编辑UI设计稿
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — 让coding agent用caveman式简练语言回复以节省token的趣味skill
+
 ## 2026-10-25
 - [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) — Anthropic官方OS级无容器沙箱，限制文件/网络访问，用于安全运行AI agent和不受信代码
 - [langfuse/langfuse](https://github.com/langfuse/langfuse) — 开源LLM应用可观测性平台，支持tracing/prompt管理/评估，可自托管
