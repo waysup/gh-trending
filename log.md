@@ -1,5 +1,19 @@
 # 推荐日志
 
+## 2026-10-27
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — 基于Karpathy对LLM编码通病总结整理的单文件CLAUDE.md规范，直接提升AI编码agent输出质量
+- [kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes) — AI驱动的本地git代理，push前自动跑review/test/lint/PR/CI全流水线把关
+- [garrytan/gstack](https://github.com/garrytan/gstack) — YC CEO开源的Claude Code技能包，覆盖Plan/Build/Review/Ship全研发节奏
+- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) — 700+一键脚本，快速在Proxmox VE上部署容器/VM应用
+- [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) — 多智能体LLM金融交易决策框架
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 面向Claude Code/Codex的综合agent harness，含311个技能+跨工具记忆库+安全扫描模块
+- [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) — AI agent技能安全扫描器，检测漏洞与提示注入风险
+- [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) — 开源agentic社交媒体自动发布调度工具
+- [microsoft/skill-recorder](https://github.com/microsoft/skill-recorder) — 录制屏幕操作自动转为可复用Skill/自动化脚本
+- [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) — 长会话上下文压缩插件，降低AI coding agent token消耗
+- [malisper/pgrust](https://github.com/malisper/pgrust) — 用Rust重写PostgreSQL数据库内核的实验项目
+- [ruvnet/RuView](https://github.com/ruvnet/RuView) — 利用商用WiFi信号做无摄像头空间感知与生命体征监测
+
 ## 2026-10-26
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential) — 低加价多模型LLM网关，分析调用流量给出成本优化与模型推荐
 - [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap) — 本地LLM模型热切换代理，按需加载卸载节省显存资源
