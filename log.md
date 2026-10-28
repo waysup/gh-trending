@@ -1,5 +1,20 @@
 # 推荐日志
 
+## 2026-10-28
+- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) — Grafana官方MCP Server，让AI agent用自然语言查询仪表盘和告警
+- [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) — 把Claude Code/Codex等CLI统一封装成OpenAI/Gemini/Claude兼容API
+- [microsoft/azure-skills](https://github.com/microsoft/azure-skills) — 微软官方Azure场景AI agent技能与MCP配置包
+- [encoredev/encore](https://github.com/encoredev/encore) — 从本地开发到云端的基础设施编排框架，Go语言声明式定义服务与云资源
+- [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios) — Go编写的终端多路复用器，统一管理多个并行AI coding agent会话的审批与报错
+- [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) — OpenTelemetry官方数据采集器，统一指标/日志/追踪管道，今日重回trending
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) — 面向Claude Code/Cursor/Codex的反AI审美俗套设计Skill
+- [HKUDS/AutoSwarm](https://github.com/HKUDS/AutoSwarm) — 让Codex、Claude Code等多个agent系统协同工作如一体
+- [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) — 用49个AI agent+72个工作流技能把Claude Code变成游戏开发工作室
+- [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) — 生产环境本体/schema变更的规划-应用-回滚工具，带爆炸半径报告
+- [zeronsh/zeron](https://github.com/zeronsh/zeron) — 面向Claude Code/Codex/Cursor/Devin等编码agent的原生控制面
+- [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) — 老牌OSINT自动化侦察工具，今日重回trending
+- [video-db/call.md](https://github.com/video-db/call.md) — 会前/会中/会后实时AI录制转录分析会议的工具
+
 ## 2026-10-27
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — 基于Karpathy对LLM编码通病总结整理的单文件CLAUDE.md规范，直接提升AI编码agent输出质量
 - [kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes) — AI驱动的本地git代理，push前自动跑review/test/lint/PR/CI全流水线把关
