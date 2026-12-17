@@ -932,3 +932,14 @@
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — Anthropic官方面向销售/法务/财务/数据等职能的Claude Cowork插件合集
 - [github/copilot-cli](https://github.com/github/copilot-cli) — GitHub官方推出的终端编程agent CLI
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 面向AI agent的网页数据抓取与结构化提取基础设施
+
+## 2026-12-17
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — Python 编写的红队自主攻击 agent，面向授权渗透测试场景，今日涨星约 1430 居榜首
+- [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) — 多 agent 协同的自主红队/攻防安全评估平台，可与 Decepticon、PentAGI 对照看 AI 渗透路线
+- [truefoundry/trueforge](https://github.com/truefoundry/trueforge) — TrueFoundry 开源的 agent 运行时层，把 LLM 包装成可上线的 agent，今日涨星约 260
+- [yetone/magpie](https://github.com/yetone/magpie) — Go 编写，把多个 AI 厂商的订阅额度汇聚成统一池供各类 coding agent 调用，类似轻量 AI 网关，今日涨星约 400
+- [sun168567/cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel) — 在中心服务器上跑 Claude Code 并通过隧道在多设备间共享会话，解决远程/跨设备续写问题
+- [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) — vLLM 官方社区维护的华为昇腾硬件插件，让主流 LLM 推理引擎跑在国产 NPU 上
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) — 从随手 vibe coding 到 agentic engineering 的 Claude Code 最佳实践合集，今日涨星约 1270
+- [openai/plugins](https://github.com/openai/plugins) — OpenAI 官方插件集合仓库（JavaScript），今日涨星约 1240，反映 Codex/agent 插件生态走向
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 例外项：把 HTML 渲染成 MP4 的开源 AI 视频编辑器，agent 可用代码生成视频，今日涨星约 1630
