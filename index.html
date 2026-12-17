@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Trending 每日精选 · AI 提效 / 运维</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<style>
+  :root {
+    --base: #1e1e2e; --mantle: #181825; --crust: #11111b;
+    --surface0: #313244; --surface1: #45475a; --overlay: #6c7086;
+    --text: #cdd6f4; --subtext: #a6adc8; --blue: #89b4fa; --mauve: #cba6f7;
+    --green: #a6e3a1; --yellow: #f9e2af; --peach: #fab387;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--base); color: var(--text);
+    font: 15px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif;
+  }
+  header {
+    position: sticky; top: 0; z-index: 2; background: var(--mantle);
+    border-bottom: 1px solid var(--surface0); padding: 14px 16px 12px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  h1 { margin: 0 0 2px; font-size: 20px; }
+  .sub { color: var(--subtext); font-size: 13px; }
+  .bar { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; align-items: center; }
+  input[type=search] {
+    flex: 1; min-width: 200px; padding: 8px 12px; border-radius: 8px;
+    border: 1px solid var(--surface1); background: var(--crust); color: var(--text); font-size: 15px;
+  }
+  input[type=search]:focus { outline: none; border-color: var(--blue); }
+  .chip {
+    padding: 6px 10px; border-radius: 999px; border: 1px solid var(--surface1);
+    background: transparent; color: var(--subtext); font-size: 13px; cursor: pointer;
+  }
+  .chip.on { background: var(--blue); color: var(--crust); border-color: var(--blue); }
+  main { padding: 12px 16px 40px; }
+  .day { margin: 18px 0 8px; }
+  .day h2 {
+    font-size: 15px; margin: 0 0 8px; color: var(--mauve); display: flex; gap: 8px; align-items: baseline;
+  }
+  .day h2 .n { color: var(--overlay); font-weight: normal; font-size: 12px; }
+  .day h2 .today { color: var(--crust); background: var(--green); font-size: 11px; padding: 1px 6px; border-radius: 4px; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li {
+    background: var(--mantle); border: 1px solid var(--surface0); border-radius: 10px;
+    padding: 10px 12px; margin-bottom: 8px;
+  }
+  li a { color: var(--blue); text-decoration: none; font-weight: 600; word-break: break-all; }
+  li a:hover { text-decoration: underline; }
+  li .owner { color: var(--subtext); font-weight: normal; }
+  li .desc { color: var(--text); margin-top: 2px; }
+  li .seen { color: var(--peach); font-size: 12px; margin-left: 6px; }
+  mark { background: var(--yellow); color: var(--crust); border-radius: 2px; }
+  .empty, .err { color: var(--subtext); text-align: center; margin-top: 40px; }
+  .err { color: var(--peach); }
+  footer { color: var(--overlay); font-size: 12px; text-align: center; padding: 20px; }
+  footer a { color: var(--subtext); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>GitHub Trending 每日精选</h1>
+    <div class="sub" id="stats">AI 提效工具 / 运维 DevOps · 每天 9:00（北京时间）自动更新</div>
+    <div class="bar">
+      <input type="search" id="q" placeholder="搜索项目名或点评，如 mcp、k8s、监控、rust" autocomplete="off">
+      <button class="chip on" data-range="all">全部</button>
+      <button class="chip" data-range="7">近 7 天</button>
+      <button class="chip" data-range="30">近 30 天</button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="list"><div class="empty">加载中…</div></main>
+<footer>数据来自 <a href="log.md">log.md</a>，由 Claude 云端定时任务每天追加 · <a href="https://github.com/waysup/gh-trending">源码</a></footer>
+
+<script>
+const $ = s => document.querySelector(s);
+let days = [];          // [{date, items:[{repo, url, desc}]}], newest first
+let range = 'all';
+
+function parse(md) {
+  const map = new Map();
+  let cur = null;
+  for (const raw of md.split('\n')) {
+    const line = raw.trim();
+    const h = line.match(/^##\s+(\d{4}-\d{2}-\d{2})/);
+    if (h) { cur = h[1]; if (!map.has(cur)) map.set(cur, []); continue; }
+    if (!cur || !line.startsWith('- ')) continue;
+    let m = line.match(/^-\s+\[([^\]]+)\]\(([^)]+)\)\s*[—–-]+\s*(.*)$/);
+    if (m) { map.get(cur).push({ repo: m[1], url: m[2], desc: m[3] }); continue; }
+    m = line.match(/^-\s+([\w.-]+\/[\w.-]+)\s*[—–-]+\s*(.*)$/);
+    if (m) map.get(cur).push({ repo: m[1], url: 'https://github.com/' + m[1], desc: m[2] });
+  }
+  return [...map.entries()]
+    .filter(([, items]) => items.length)
+    .sort((a, b) => b[0].localeCompare(a[0]))
+    .map(([date, items]) => ({ date, items }));
+}
+
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function hl(text, q) {
+  const t = esc(text);
+  if (!q) return t;
+  const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+  return t.replace(re, '<mark>$1</mark>');
+}
+function cnDate(d) {
+  const [y, m, dd] = d.split('-').map(Number);
+  const w = '日一二三四五六'[new Date(y, m - 1, dd).getDay()];
+  return `${y}年${m}月${dd}日 周${w}`;
+}
+function todayCN() {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(new Date());
+}
+
+function render() {
+  const q = $('#q').value.trim();
+  const ql = q.toLowerCase();
+  const today = todayCN();
+  const cutoff = range === 'all' ? '' :
+    new Date(Date.now() - (Number(range) - 1) * 864e5).toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' });
+
+  // how many times each repo has been recommended overall
+  const count = {};
+  for (const d of days) for (const it of d.items) count[it.repo] = (count[it.repo] || 0) + 1;
+
+  let html = '', shown = 0;
+  for (const d of days) {
+    if (cutoff && d.date < cutoff) continue;
+    const items = d.items.filter(it => !ql || (it.repo + ' ' + it.desc).toLowerCase().includes(ql));
+    if (!items.length) continue;
+    shown += items.length;
+    html += `<section class="day"><h2>${cnDate(d.date)}${d.date === today ? '<span class="today">今天</span>' : ''}<span class="n">${items.length} 个</span></h2><ul>`;
+    for (const it of items) {
+      const [owner, name] = it.repo.includes('/') ? it.repo.split('/') : ['', it.repo];
+      const times = count[it.repo] > 1 ? `<span class="seen">上榜 ${count[it.repo]} 次</span>` : '';
+      html += `<li><a href="${esc(it.url)}" target="_blank" rel="noopener"><span class="owner">${hl(owner, q)}/</span>${hl(name, q)}</a>${times}<div class="desc">${hl(it.desc, q)}</div></li>`;
+    }
+    html += '</ul></section>';
+  }
+  $('#list').innerHTML = html || '<div class="empty">没有匹配的项目</div>';
+  const total = days.reduce((n, d) => n + d.items.length, 0);
+  $('#stats').textContent = `AI 提效工具 / 运维 DevOps · 共 ${days.length} 天 ${total} 条` +
+    (q || range !== 'all' ? ` · 当前显示 ${shown} 条` : '') + ' · 每天 9:00（北京时间）自动更新';
+}
+
+document.querySelectorAll('.chip').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.chip').forEach(x => x.classList.remove('on'));
+  b.classList.add('on'); range = b.dataset.range; render();
+});
+$('#q').addEventListener('input', render);
+
+fetch('log.md?t=' + Date.now())
+  .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+  .then(md => { days = parse(md); render(); })
+  .catch(e => { $('#list').innerHTML = `<div class="err">读取 log.md 失败：${esc(e.message)}</div>`; });
+</script>
+</body>
+</html>
