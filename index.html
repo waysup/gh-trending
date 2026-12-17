@@ -51,7 +51,22 @@
   li a:hover { text-decoration: underline; }
   li .owner { color: var(--subtext); font-weight: normal; }
   li .desc { color: var(--text); margin-top: 2px; }
-  li .seen { color: var(--peach); font-size: 12px; margin-left: 6px; }
+  li .seen { color: var(--peach); font-size: 12px; margin-left: 6px; white-space: nowrap; }
+  li .top { display: flex; gap: 10px; align-items: flex-start; }
+  li .av { width: 36px; height: 36px; border-radius: 8px; flex: none; background: var(--surface0); }
+  li .body { min-width: 0; flex: 1; }
+  li .en { color: var(--subtext); font-size: 13px; margin-top: 4px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-size: 12.5px; color: var(--subtext); }
+  .meta b { color: var(--text); font-weight: 600; }
+  .meta .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: -1px; }
+  .meta a { color: var(--subtext); font-weight: normal; }
+  .meta .warn { color: var(--peach); }
+  .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+  .tag { font-size: 11.5px; padding: 1px 7px; border-radius: 999px; background: var(--surface0); color: var(--blue); cursor: pointer; }
+  select {
+    padding: 6px 8px; border-radius: 8px; border: 1px solid var(--surface1);
+    background: var(--crust); color: var(--text); font-size: 13px;
+  }
   mark { background: var(--yellow); color: var(--crust); border-radius: 2px; }
   .empty, .err { color: var(--subtext); text-align: center; margin-top: 40px; }
   .err { color: var(--peach); }
@@ -69,16 +84,19 @@
       <button class="chip on" data-range="all">全部</button>
       <button class="chip" data-range="7">近 7 天</button>
       <button class="chip" data-range="30">近 30 天</button>
+      <select id="sort"><option value="date">按日期</option><option value="stars">按星标（全部）</option></select>
+      <select id="lang"><option value="">全部语言</option></select>
     </div>
   </div>
 </header>
 <main class="wrap" id="list"><div class="empty">加载中…</div></main>
-<footer>数据来自 <a href="log.md">log.md</a>，由 Claude 云端定时任务每天追加 · <a href="https://github.com/waysup/gh-trending">源码</a></footer>
+<footer>推荐来自 <a href="log.md">log.md</a>（Claude 云端定时任务每天追加），仓库信息来自 GitHub API（<a href="repos.json">repos.json</a>，每天刷新） · <a href="https://github.com/waysup/gh-trending">源码</a></footer>
 
 <script>
 const $ = s => document.querySelector(s);
 let days = [];          // [{date, items:[{repo, url, desc}]}], newest first
 let range = 'all';
+let meta = {}, metaUpdated = '';
 
 function parse(md) {
   const map = new Map();
@@ -106,6 +124,46 @@ function hl(text, q) {
   const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
   return t.replace(re, '<mark>$1</mark>');
 }
+function kfmt(n) {
+  if (n == null) return '';
+  return n >= 1e5 ? Math.round(n / 1e3) + 'k' : n >= 1e3 ? (n / 1e3).toFixed(1).replace(/\.0$/, '') + 'k' : String(n);
+}
+function ago(d) {
+  if (!d) return '';
+  const days = Math.floor((Date.now() - new Date(d + 'T00:00:00Z')) / 864e5);
+  if (days < 1) return '今天';
+  if (days < 30) return days + ' 天前';
+  if (days < 365) return Math.floor(days / 30) + ' 个月前';
+  return (days / 365).toFixed(1).replace(/\.0$/, '') + ' 年前';
+}
+function haystack(it) {
+  const m = meta[it.repo] || {};
+  return [it.repo, it.desc, m.desc, m.lang, ...(m.topics || [])].join(' ').toLowerCase();
+}
+function card(it, q, count, showDate) {
+  const m = meta[it.repo] || {};
+  const [owner, name] = it.repo.includes('/') ? it.repo.split('/') : ['', it.repo];
+  const times = count[it.repo] > 1 ? `<span class="seen">上榜 ${count[it.repo]} 次</span>` : '';
+  const bits = [];
+  if (showDate) bits.push(`推荐于 ${it.date}`);
+  if (m.stars != null) bits.push(`★ <b>${kfmt(m.stars)}</b>`);
+  if (m.forks != null) bits.push(`⑂ ${kfmt(m.forks)}`);
+  if (m.lang) bits.push(`<span><span class="dot" style="background:${esc(m.langColor || '#888')}"></span>${esc(m.lang)}</span>`);
+  if (m.created) bits.push(`创建 ${m.created.slice(0, 7)}`);
+  if (m.pushed) bits.push(`更新 ${ago(m.pushed)}`);
+  if (m.license && m.license !== 'NOASSERTION') bits.push(esc(m.license));
+  if (m.home) bits.push(`<a href="${esc(m.home)}" target="_blank" rel="noopener">官网 ↗</a>`);
+  if (m.archived) bits.push('<span class="warn">已归档</span>');
+  if (m.missing) bits.push('<span class="warn">仓库已改名、删除或转为私有</span>');
+  const tags = (m.topics || []).map(t => `<span class="tag" data-t="${esc(t)}">${hl(t, q)}</span>`).join('');
+  return `<li><div class="top">${m.avatar ? `<img class="av" loading="lazy" src="${esc(m.avatar)}&s=72" alt="">` : ''}<div class="body">
+    <a href="${esc(it.url)}" target="_blank" rel="noopener"><span class="owner">${hl(owner, q)}/</span>${hl(name, q)}</a>${times}
+    <div class="desc">${hl(it.desc, q)}</div>
+    ${m.desc ? `<div class="en">${hl(m.desc, q)}</div>` : ''}
+    ${bits.length ? `<div class="meta">${bits.map(b => `<span>${b}</span>`).join('')}</div>` : ''}
+    ${tags ? `<div class="tags">${tags}</div>` : ''}
+  </div></div></li>`;
+}
 function cnDate(d) {
   const [y, m, dd] = d.split('-').map(Number);
   const w = '日一二三四五六'[new Date(y, m - 1, dd).getDay()];
@@ -118,32 +176,41 @@ function todayCN() {
 function render() {
   const q = $('#q').value.trim();
   const ql = q.toLowerCase();
+  const lang = $('#lang').value;
+  const sort = $('#sort').value;
   const today = todayCN();
   const cutoff = range === 'all' ? '' :
     new Date(Date.now() - (Number(range) - 1) * 864e5).toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' });
-
-  // how many times each repo has been recommended overall
   const count = {};
   for (const d of days) for (const it of d.items) count[it.repo] = (count[it.repo] || 0) + 1;
+  const keep = it => (!ql || haystack(it).includes(ql)) && (!lang || (meta[it.repo] || {}).lang === lang);
 
   let html = '', shown = 0;
-  for (const d of days) {
-    if (cutoff && d.date < cutoff) continue;
-    const items = d.items.filter(it => !ql || (it.repo + ' ' + it.desc).toLowerCase().includes(ql));
-    if (!items.length) continue;
-    shown += items.length;
-    html += `<section class="day"><h2>${cnDate(d.date)}${d.date === today ? '<span class="today">今天</span>' : ''}<span class="n">${items.length} 个</span></h2><ul>`;
-    for (const it of items) {
-      const [owner, name] = it.repo.includes('/') ? it.repo.split('/') : ['', it.repo];
-      const times = count[it.repo] > 1 ? `<span class="seen">上榜 ${count[it.repo]} 次</span>` : '';
-      html += `<li><a href="${esc(it.url)}" target="_blank" rel="noopener"><span class="owner">${hl(owner, q)}/</span>${hl(name, q)}</a>${times}<div class="desc">${hl(it.desc, q)}</div></li>`;
+  if (sort === 'stars') {
+    const best = new Map();   // 同一仓库只出现一次，取最近一次推荐
+    for (const d of days) {
+      if (cutoff && d.date < cutoff) continue;
+      for (const it of d.items) if (keep(it) && !best.has(it.repo)) best.set(it.repo, { ...it, date: d.date });
     }
-    html += '</ul></section>';
+    const list = [...best.values()].sort((a, b) => ((meta[b.repo] || {}).stars || 0) - ((meta[a.repo] || {}).stars || 0));
+    shown = list.length;
+    if (list.length) html = `<section class="day"><h2>按星标排序<span class="n">${list.length} 个仓库（去重）</span></h2><ul>${list.map(it => card(it, q, count, true)).join('')}</ul></section>`;
+  } else {
+    for (const d of days) {
+      if (cutoff && d.date < cutoff) continue;
+      const items = d.items.filter(keep);
+      if (!items.length) continue;
+      shown += items.length;
+      html += `<section class="day"><h2>${cnDate(d.date)}${d.date === today ? '<span class="today">今天</span>' : ''}<span class="n">${items.length} 个</span></h2><ul>`;
+      html += items.map(it => card(it, q, count, false)).join('');
+      html += '</ul></section>';
+    }
   }
   $('#list').innerHTML = html || '<div class="empty">没有匹配的项目</div>';
   const total = days.reduce((n, d) => n + d.items.length, 0);
   $('#stats').textContent = `AI 提效工具 / 运维 DevOps · 共 ${days.length} 天 ${total} 条` +
-    (q || range !== 'all' ? ` · 当前显示 ${shown} 条` : '') + ' · 每天 9:00（北京时间）自动更新';
+    (q || lang || range !== 'all' || sort !== 'date' ? ` · 当前显示 ${shown} 条` : '') +
+    ' · 每天 9:00（北京时间）自动更新' + (metaUpdated ? ` · 星标数据 ${metaUpdated.slice(0, 10)}` : '');
 }
 
 document.querySelectorAll('.chip').forEach(b => b.onclick = () => {
@@ -151,11 +218,26 @@ document.querySelectorAll('.chip').forEach(b => b.onclick = () => {
   b.classList.add('on'); range = b.dataset.range; render();
 });
 $('#q').addEventListener('input', render);
+$('#sort').addEventListener('change', render);
+$('#lang').addEventListener('change', render);
+$('#list').addEventListener('click', e => {
+  const t = e.target.closest('.tag');
+  if (t) { $('#q').value = t.dataset.t; render(); window.scrollTo({ top: 0 }); }
+});
 
-fetch('log.md?t=' + Date.now())
-  .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
-  .then(md => { days = parse(md); render(); })
-  .catch(e => { $('#list').innerHTML = `<div class="err">读取 log.md 失败：${esc(e.message)}</div>`; });
+const bust = '?t=' + Date.now();
+Promise.all([
+  fetch('log.md' + bust).then(r => { if (!r.ok) throw new Error('log.md HTTP ' + r.status); return r.text(); }),
+  fetch('repos.json' + bust).then(r => r.ok ? r.json() : null).catch(() => null),
+]).then(([md, j]) => {
+  days = parse(md);
+  if (j) { meta = j.repos || {}; metaUpdated = j.updated || ''; }
+  const langs = {};
+  for (const d of days) for (const it of d.items) { const l = (meta[it.repo] || {}).lang; if (l) langs[l] = (langs[l] || 0) + 1; }
+  $('#lang').innerHTML = '<option value="">全部语言</option>' +
+    Object.entries(langs).sort((a, b) => b[1] - a[1]).map(([l, n]) => `<option value="${esc(l)}">${esc(l)}（${n}）</option>`).join('');
+  render();
+}).catch(e => { $('#list').innerHTML = `<div class="err">读取失败：${esc(e.message)}</div>`; });
 </script>
 </body>
 </html>
