@@ -943,3 +943,18 @@
 - [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) — 从随手 vibe coding 到 agentic engineering 的 Claude Code 最佳实践合集，今日涨星约 1270
 - [openai/plugins](https://github.com/openai/plugins) — OpenAI 官方插件集合仓库（JavaScript），今日涨星约 1240，反映 Codex/agent 插件生态走向
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 例外项：把 HTML 渲染成 MP4 的开源 AI 视频编辑器，agent 可用代码生成视频，今日涨星约 1630
+
+## 2026-12-18
+- [mattpocock/skills](https://github.com/mattpocock/skills) — Matt Pocock 从自己的 agent 工作流里提炼的工程师向 Skills 合集，今日涨星约 1350 居榜首
+- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) — Go 编写的一体化安全扫描器，覆盖容器镜像/K8s/代码仓库/云配置的漏洞、错误配置、密钥与 SBOM，今日涨星约 370
+- [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) — Go 编写的全自动 AI 渗透测试 agent 系统，可与昨日的 Decepticon、T3MP3ST 对照看多 agent 攻防路线
+- [skyhook-io/radar](https://github.com/skyhook-io/radar) — Go 编写的 Kubernetes 可视化 UI，内置 MCP Server，让 AI agent 直接查询集群状态
+- [komari-monitor/komari](https://github.com/komari-monitor/komari) — 轻量自托管服务器监控工具，适合个人/小规模机器的探针式运维面板
+- [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) — Go 编写的密钥泄露检测工具，可接入 pre-commit 与 CI 扫描仓库历史，今日涨星约 50
+- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — Google 官方面向 Gemini API/SDK 与 agent 交互的 Skills 集合，对标 Anthropic Skills 生态，今日涨星约 265
+- [t8y2/dbx](https://github.com/t8y2/dbx) — Rust 编写的轻量跨平台数据库客户端，支持 100+ 种数据库，内置 AI、MCP、CLI 与 Docker 部署，今日涨星约 225
+- [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os) — Cloudflare 官方基于 Workers 的 agent 工作空间，把文档、应用与 agent 放在同一运行环境
+- [mastra-ai/mastra](https://github.com/mastra-ai/mastra) — TypeScript 的 AI 应用与 agent 开发框架，适合前端/全栈团队编排 agent 与工作流
+- [MemPalace/mempalace](https://github.com/MemPalace/mempalace) — 自称基准测试成绩最好的开源 AI 记忆系统，为 agent 提供长期记忆层
+- [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) — 面向生产环境的 agentic RAG 实战课程仓库，今日涨星约 375
+- [morluto/rea](https://github.com/morluto/rea) — 例外项：应用行为与原生二进制逆向分析工具，今日涨星约 1215，安全审计向可留意
