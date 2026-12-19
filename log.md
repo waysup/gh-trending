@@ -958,3 +958,17 @@
 - [MemPalace/mempalace](https://github.com/MemPalace/mempalace) — 自称基准测试成绩最好的开源 AI 记忆系统，为 agent 提供长期记忆层
 - [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) — 面向生产环境的 agentic RAG 实战课程仓库，今日涨星约 375
 - [morluto/rea](https://github.com/morluto/rea) — 例外项：应用行为与原生二进制逆向分析工具，今日涨星约 1215，安全审计向可留意
+
+## 2026-12-19
+- [stablyai/orca](https://github.com/stablyai/orca) — TypeScript 的 AI agent "舰队"调度平台，跨桌面/移动/远程复用 Claude Code、Codex 订阅，今日涨星约 2730 居榜首，较 10-21 首次上榜明显爆发
+- [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) — Python 编写的 MCP Server，让 AI agent 直接调用 150+ 种网络安全工具做授权渗透测试，今日涨星约 650
+- [garrytan/gstack](https://github.com/garrytan/gstack) — TypeScript 的 coding agent 工程护栏：代码评审、QA、危险命令拦截与带证据的 PR，今日涨星约 224
+- [Tencent/LoopForge](https://github.com/Tencent/LoopForge) — 腾讯开源的 Go 自托管工作流引擎，用审批关卡编排多个 coding agent，今日涨星约 69
+- [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom) — 在隔离沙箱里跑云端 agent，会话可在 Mac 与云之间无缝迁移，今日涨星约 87
+- [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) — TypeScript 上下文压缩插件，针对长会话与小上下文窗口模型省 token
+- [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) — Rust 编写的 agent 编程 CLI 长期记忆层，支持在不同厂商 agent 间交接上下文
+- [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) — Go 编写的订阅中转服务，把 Claude/OpenAI/Gemini/Grok 订阅统一成一个 API，与 magpie 同类的轻量 AI 网关，今日涨星约 74
+- [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) — Go 编写的凭据泄露扫描器，能对发现的密钥做在线验证以降低误报，可与 gitleaks 对照
+- [netbirdio/netbird](https://github.com/netbirdio/netbird) — 基于 WireGuard 的零信任组网方案，身份驱动的 P2P 互联，自托管替代 Tailscale
+- [Project-HAMi/HAMi](https://github.com/Project-HAMi/HAMi) — Kubernetes 上的异构 GPU 共享与调度中间件，提高 AI 推理集群的 GPU 利用率
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 例外项：让 coding agent 用代码生成电影感发布视频与动效，今日涨星约 677
