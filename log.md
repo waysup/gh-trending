@@ -972,3 +972,18 @@
 - [netbirdio/netbird](https://github.com/netbirdio/netbird) — 基于 WireGuard 的零信任组网方案，身份驱动的 P2P 互联，自托管替代 Tailscale
 - [Project-HAMi/HAMi](https://github.com/Project-HAMi/HAMi) — Kubernetes 上的异构 GPU 共享与调度中间件，提高 AI 推理集群的 GPU 利用率
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 例外项：让 coding agent 用代码生成电影感发布视频与动效，今日涨星约 677
+
+## 2026-12-20
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) — Rust 生态的开源 coding agent，对标 Claude Code/Codex 的终端 agent，今日涨星约 345
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — Go 编写的 coding agent 技能+本地代理，压缩模型回答与工具输出并保留原文可还原，直接省 token，今日涨星约 168
+- [QuantumNous/new-api](https://github.com/QuantumNous/new-api) — Go 编写的自托管 AI 网关，兼容 OpenAI/Claude/Gemini 接口，带路由、权限控制与成本追踪，可与 litellm 对照
+- [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — 连接 agent 与前端应用的开放协议，补齐 MCP/A2A 之外的"agent→UI"一环，今日涨星约 94
+- [agentscope-ai/AgentTeams](https://github.com/agentscope-ai/AgentTeams) — 阿里 AgentScope 出品的多 agent 协作系统，基于 Matrix 房间做人在回路的任务协调
+- [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) — 免费的 AI coding agent，覆盖桌面/CLI/浏览器，今日涨星约 59
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — 3800+ 条可复用 agent 技能库，附 CLI 与 MCP 支持，适配 Claude Code/Codex/Cursor/Gemini CLI
+- [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) — Go 编写的自主 AI 渗透测试集群，面向 Web/API，用非 LLM 的验证环节压低误报，今日涨星约 126
+- [betterleaks/betterleaks](https://github.com/betterleaks/betterleaks) — Go 编写的密钥泄露扫描器，定位为 gitleaks 的新一代替代，今日涨星约 95
+- [dagger/dagger](https://github.com/dagger/dagger) — 可编程的 CI/CD 自动化引擎，同一套流水线本地、CI、云端一致运行，容器化构建的代表项目
+- [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) — Rust 编写的跨平台网络流量监控工具，图形界面直观查看连接与流量，今日涨星约 49
+- [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) — Go 编写的多协议多用户代理面板，Web 化管理 Xray 等节点，自托管网络运维常用
+- [antirez/ds4](https://github.com/antirez/ds4) — 例外项：antirez（Redis 作者）用 C 写的 DeepSeek 4 本地推理引擎，支持 Metal/CUDA/ROCm
