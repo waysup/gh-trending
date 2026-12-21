@@ -987,3 +987,16 @@
 - [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) — Rust 编写的跨平台网络流量监控工具，图形界面直观查看连接与流量，今日涨星约 49
 - [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) — Go 编写的多协议多用户代理面板，Web 化管理 Xray 等节点，自托管网络运维常用
 - [antirez/ds4](https://github.com/antirez/ds4) — 例外项：antirez（Redis 作者）用 C 写的 DeepSeek 4 本地推理引擎，支持 Metal/CUDA/ROCm
+
+## 2026-12-21
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) — TypeScript 的开源渗透测试 harness，把 AI agent 接入授权攻防流程，今日涨星约 511，可与 pentagi、Decepticon 对照
+- [1jehuang/jcode](https://github.com/1jehuang/jcode) — Rust 编写的高性能 coding agent harness，主打多 agent 并行开发工作流，对标 Claude Code/Codex，今日涨星约 180
+- [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) — TypeScript 的轻量 LLM 网关，一个 /v1 端点路由多家免费模型并带故障转移，与 new-api、sub2api 同类，今日涨星约 337
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — TypeScript 的 agent 会话记忆插件，压缩采集到的操作记录并在后续会话重新注入，跨会话保留上下文，今日涨星约 144
+- [zzet/gortex](https://github.com/zzet/gortex) — Go 编写的本地代码图谱，通过 MCP/CLI 给 coding agent 提供符号级代码检索，减少盲读文件的 token 消耗
+- [cline/cline](https://github.com/cline/cline) — 自主 coding agent，同时提供 SDK、IDE 扩展与 CLI 三种形态，开源 agent 生态的老牌代表
+- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — Python 工具，把网站流量逆向成带类型的 API 客户端，方便 agent 绕开网页直接调接口，今日涨星约 277
+- [dagucloud/dagu](https://github.com/dagucloud/dagu) — Go 编写的自托管工作流编排器，用声明式 YAML 定义任务，轻量替代 Airflow/cron 的运维调度方案
+- [meshery/meshery](https://github.com/meshery/meshery) — Go 编写的云原生管理平台，可视化设计、部署并管理 K8s 与服务网格配置，CNCF 生态项目
+- [ollama/ollama](https://github.com/ollama/ollama) — Go 编写的本地大模型运行与管理工具，一条命令拉起开源模型并提供 API，今日涨星约 140
+- [immich-app/immich](https://github.com/immich-app/immich) — 例外项：自托管照片与视频管理方案，Google Photos 的主流开源替代，今日涨星约 682
